@@ -1,8 +1,17 @@
 # Description générale du projet
 
 1. Contexte
+Le projet consiste en un site permettant de poster et visualiser les photos d'œuvres que leurs créateur pourrait publier.
+
+Les visiteurs du site peuvent simplement regarder le contenu de celui-ci mais ne peuvent pas interagir.
+
+Les utilisateurs connectés peuvent quant à eux laisser une réaction sur une image au choix, partager une image posté et laisser un commentaire sur celle-ci. Ils peuvent également discuter entre eux de leurs différentes techniques de travails.
 
 2. Présentation du client et de son domaine d'activité
+
+Notre client s'appel Grégoire Thibault. Il souhaite avoir un site internet permettant de partager, avec d'autres artistes, les œuvres qu'ils créent ainsi que de pouvoir discuter des différentes techniques de travails utilisé par chacun.
+
+Nous avons prévu un rendez-vous avec le client toutes les deux semaines pour suivre l'avancement du projet.
 
 3. Description du besoin
 
