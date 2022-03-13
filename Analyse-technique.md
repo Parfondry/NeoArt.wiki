@@ -29,6 +29,10 @@ Au niveau de python, nous avons vu que flask et django existe, les performances 
 
 ![](https://i.goopics.net/6b8u0g.jpg)
 
+## texte explicatif:
+
+L'utilisateur interagis avec un ordinateur. Sur celui-ci, l'utilisateur retrouve le frontend qui communique avec le backend grâce à des APIs. Le backend permet de communiquer les informations qui se trouvent en base de données et sur un serveur web.
+
 3. Diagramme de classes UML
 
 [Diagramme de classes] 
