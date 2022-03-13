@@ -23,6 +23,25 @@ afin de d'apporter des informations supplémentaires.
 - Afficher le texte descriptif en dessous de chaque photo (1h).
 - Ajouter le texte dans la db (1h).
 
+## user Story n°?: Intégration image
+### Description:
+En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin  avoir un aperçu des fonctionnalités du site
+
+## US??: Intégrer une image
+### En tant qu’utilisateur connecté, je veux pouvoir ajouter une image sur le site afin de la partager aux autres utilisateurs.
+
+###Importance élevée.
+
+### Description : Lorsqu’un utilisateur est connecté sur le site, il doit pouvoir ajouter une image via un bouton sur le site pour partager l’image avec les autres utilisateurs du site.
+
+![](https://i.goopics.net/3klol4.png)
+
+### Critère d’acceptation : La fonctionnalité est validée lorsque l’utilisateur, lorsqu’il est connecté au site, peut ajouter une image qu’il possède sur le site et que cette image est enregistrée.
+### Tâches qui la composent :
+* Créé un bouton « ajouter » sur une page du site (30m)
+* Ajouter en DB l’utilisateur qui a ajouté l’image ainsi que l’image elle-même(2h)
+* A chaque ouverture du site, récupérer les images en DB et les affiches (1h)
+
 
 ### Critères de validation
 Le texte descriptif doit être introduit par l’utilisateur qui a posté l’image et doit être visible pour tous les utilisateurs qui voient cette image.
@@ -44,24 +63,7 @@ Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la te
 
 ## US1: accueil
 ### Description:
-En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin  avoir un aperçu des fonctionnalités du site
-
-## US??: Intégrer une image
-### En tant qu’utilisateur connecté, je veux pouvoir ajouter une image sur le site afin de la partager aux autres utilisateurs.
-
-###Importance élevée.
-
-### Description : Lorsqu’un utilisateur est connecté sur le site, il doit pouvoir ajouter une image via un bouton sur le site pour partager l’image avec les autres utilisateurs du site.
-
-![](https://i.goopics.net/3klol4.png)
-
-### Critère d’acceptation : La fonctionnalité est validée lorsque l’utilisateur, lorsqu’il est connecté au site, peut ajouter une image qu’il possède sur le site et que cette image est enregistrée.
-### Tâches qui la composent :
-* Créé un bouton « ajouter » sur une page du site (30m)
-* Ajouter en DB l’utilisateur qui a ajouté l’image ainsi que l’image elle-même(2h)
-* A chaque ouverture du site, récupérer les images en DB et les affiches (1h)
-
-
+En tant qu'utilisateur connecté, je souhaites pouvoir ajouter un descriptif sous l'image que je poste afin d'y apporter des informations.
 
 ## US??: Intégration d'une description
 ### Description:
