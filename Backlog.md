@@ -64,26 +64,27 @@ En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peinture
 Cette fonctionnalité permettra aux utilisateurs de filtrer les images en fonction de différents critères.
 
 ### Prérequis :
-•	Base de données.
-•	API
-•	Serveur backend opérationnel.
+*	Base de données.
+*	API
+*	Serveur backend opérationnel.
 
 
 ### Critères d'acceptation :  
-•	L'utilisateur doit pouvoir choisir des mots-clés.
-•	L'utilisateur doit pouvoir sélectionner une date particulière.
-•	L'utilisateur doit avoir un auto-complétions.
+*	L'utilisateur doit pouvoir choisir des mots-clés.
+*	L'utilisateur doit pouvoir sélectionner une date particulière.
+*	L'utilisateur doit avoir un auto-complétions.
 
 ### Etapes :
 
-US05 :01 Création d'une barre de recherche (2h)
-US05 :02 Création des filtres(4h)
+* US05 : 01 Création d'une barre de recherche (2h)
+* US05 : 02 Création des filtres(4h)
+
 Filtres :  
-•	Catégories
-•	Dates 
-•	Localisation
-•	Nombres Likes et commentaires
-•	Dessins ou peintures
+*	Catégories
+*	Dates 
+*	Localisation
+*	Nombres Likes et commentaires
+*	Dessins ou peintures
 
 
 # User Story
