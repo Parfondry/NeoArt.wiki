@@ -6,7 +6,7 @@
 
 # Backend
 
-**[Technologie choisie]**
+**NODE.js**
 
 1. Justification du choix 
 
