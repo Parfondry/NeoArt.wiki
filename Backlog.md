@@ -57,7 +57,7 @@ Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la te
 2/5
 <br><br><br>
 
-## US05 : Filtre (Le 5 donne la priorité)
+## US05 : Filtre
 En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peintures d'autres utilisateurs en fonction de critères spécifiques afin de m'y retrouver plus facilement dans mes recherches.
 
 ### Description :
