@@ -6,11 +6,126 @@
 
 # User Stories
 
-[A TRIER PAR PRIORITE]
+# User Story Personnel
 
-[Pour les US persos : Indiquer le nom de l'étudiant responsable]
+# Description des User Story Personnel
 
-1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
-2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
+## User Story n°?: Texte descriptif
+### Description:
+En tant qu'utilisateur inscrit, 
+je veux pouvoir disposer d’un texte descriptif pour chaque création que je met en ligne 
+afin de d'apporter des informations supplémentaires.
+
+![](https://i.goopics.net/2yv8c7.png)
+
+### Technical Tasks
+- Créer le pop-up qui demande le texte descriptif (30 min).
+- Afficher le texte descriptif en dessous de chaque photo (1h).
+- Ajouter le texte dans la db (1h).
+
+
+### Critères de validation
+Le texte descriptif doit être introduit par l’utilisateur qui a posté l’image et doit être visible pour tous les utilisateurs qui voient cette image.
+Si l’utilisateur n’introduit pas de texte, un message d’alerte apparaît à l’écran.
+Si l’utilisateur introduit un texte trop long, un message d’alerte apparaît à l’écran.
+Si l’utilisateur ne souhaite pas ajouter de texte descriptif, il peut cliquer sur un bouton ‘pas de description’. l’image ne sera donc pas accompagnée d’une description.
+Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la texte descriptif s’envoie en même temps que l’image et sera visible par les autres utilisateurs.
+
+
+### Estimation de la durée
+2h30
+### Valeur
+2/5
+<br><br><br>
+
+# User Story
+
+# Description des User Story
+
+## US1: accueil
+### Description:
+En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin  avoir un aperçu des fonctionnalités du site
+
+## US??: Intégrer une image
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir ajouter une image afin de la partager.
+
+## US??: Intégration d'une description
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir ajouter un descriptif sous l'image que je poste afin d'y apporter des informations.
+
+## US??: Intégration de réactions
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir mettre une réaction sous une image afin de montrer mon appréciation.
+
+## US??: inscription
+### Description:
+En tant qu'utilisateur, je  souhaite pouvoir créer un compte sur base d'un formulaire (nom d'utilisateur, mot de passe) afin de pouvoir poster une photo, réagir, mettre un commentaire, ...  
+
+## US??: connexion/ déconnexion
+### Description:
+En tant qu'utilisateur possédant un compte, je souhaite pouvoir me connecter à celui-ci afin de pouvoir poster, liker, ... et me déconnecter afin d'arrêter la connexion avec le site.
+
+## US??: Intégration commentaire
+### Description:
+En tant qu'utilisateur connecter, je souhaites pouvoir ajouter des commentaires a une image afin de pouvoir exprimer mon avis a propos d'une image.
+
+## US??: Filtre par tag
+### Description:
+En tant que visiteur, je souhaites pouvoir rechercher des image par des tags afin de trouver des image plus facilement
+
+## US??: Ajout/modification de tag
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir ajouter ou retiré un tag pour une image déjà poster ou non
+
+## US??: Barre de recherche
+### Description:
+En tant que visiteur, je souhaites pouvoir rechercher des mots clé dans un barre de recherche afin de trouver des post relier a ma recherche
+
+## US??: Signalement d'un post
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir signaler un post ne respectant pas les conditions d'utilisations
+
+## US??: Suppression d'une image
+### Description:
+En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un post que j'ai fait précédemment
+
+## US??: Suppression de compte
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir supprimer mon compte personnel
+
+## US??: Suppression d'un commentaire
+### Description:
+En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un commentaire que j'ai poster
+
+## US??: Chat en direct
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir participer a un chat défilant en direct
+
+## US??: Message priver
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir envoie des message priver a un autre utilisateur
+
+## US??: Image de profil
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir changer ma photo de profil
+
+## US??: Information de profil
+### Description:
+En tant qu'utilisateur connecté, souhaites pouvoir changer les informations sur mon profil
+
+## US??: Bannissement
+### Description:
+En tant que staff, je souhaites pouvoir bannir les comptes ne respectant pas le conditions d'utilisations 
+
+## US??: Suppression d'un commentaire Staff
+### Description:
+En tant que staff, je souhaites pouvoir supprimer un commentaire ne respectant pas les conditions d'utilisations
+
+## US??: Suppression d'image Staff
+### Description:
+En tant que staff, je souhaites pouvoir supprimer une image qui ne respecte pas les conditions d'utilisations
+
+## US??: Mode nuit (bonus)
+### Description:
+En tant que visiteur, je souhaites pouvoir passer en mode nuit afin d'avoir une visite plus confortable
