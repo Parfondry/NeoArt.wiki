@@ -21,7 +21,7 @@ Les utilisateurs connectés peuvent quant à eux laisser une réaction sur une i
 ## Technologies choisies
 
 * Backend : Node.js
-* Frontend : 
+* Frontend : React
 * ... 
 
 ## Site du projet
