@@ -12,11 +12,15 @@ Mickael Parfondry | Parfondry | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Le projet consiste en un site permettant de poster et visualiser les photos d'œuvres que leurs créateur pourrait publier.
+
+Les visiteurs du site peuvent simplement regarder le contenu de celui-ci mais ne peuvent pas interagir.
+
+Les utilisateurs connectés peuvent quant à eux laisser une réaction sur une image au choix, partager une image posté et laisser un commentaire sur celle-ci. Ils peuvent également discuter entre eux de leurs différentes techniques de travails.
 
 ## Technologies choisies
 
-* Backend : 
+* Backend : Node.js
 * Frontend : 
 * ... 
 
