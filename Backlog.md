@@ -30,7 +30,7 @@ En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil 
 ## US??: Intégrer une image
 ### En tant qu’utilisateur connecté, je veux pouvoir ajouter une image sur le site afin de la partager aux autres utilisateurs.
 
-###Importance élevée.
+### Importance élevée.
 
 ### Description : Lorsqu’un utilisateur est connecté sur le site, il doit pouvoir ajouter une image via un bouton sur le site pour partager l’image avec les autres utilisateurs du site.
 
@@ -55,7 +55,6 @@ Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la te
 2h30
 ### Valeur
 2/5
-<br><br><br>
 
 ## US05 : Filtre
 En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peintures d'autres utilisateurs en fonction de critères spécifiques afin de m'y retrouver plus facilement dans mes recherches.
@@ -86,6 +85,36 @@ Filtres :
 *	Nombres Likes et commentaires
 *	Dessins ou peintures
 
+## User Story n°?: aimer un post
+
+En tant qu’utilisateur connecté, j’aimerais pouvoir aimer un post afin de pouvoir donner du soutien aux postes que j’apprécie. 
+
+### Description:
+
+Un bouton avec une icône de cœur qui quand activée va aller incrémenter un compteur du nombre total de like. Avec un nombre de 1 like par personne maximum. 
+
+![](https://i.goopics.net/yw327h.png)
+
+### Priorité:
+4/5
+
+### Critère d’acceptation :
+
+-Quand un post est ajouter si un utilisateur appuie sur le bouton like le compteur de like doit être incrémenté de 1 et l’affichage mis à jour avec le nombre de like et la couleur du cœur. 
+-Quand l’utilisateur réappuie sur le bouton pour la 2eme fois le like s’enlève et le compteur décrémentes.
+
+### Etapes:
+
+- Crée un bouton like
+- Crée un service qui récupère le nombre de like
+- Afficher le nombre de like
+- Crée un service qui ajoute/retire les likes
+
+### Temps estimé
+
+2H30
+
+<br><br><br>
 
 # User Story
 
