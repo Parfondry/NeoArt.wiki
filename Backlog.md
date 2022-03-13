@@ -10,6 +10,7 @@
 
 # Description des User Story Personnel
 
+# Louis
 ## User Story n°?: Texte descriptif
 ### Description:
 En tant qu'utilisateur inscrit, 
@@ -23,6 +24,7 @@ afin de d'apporter des informations supplémentaires.
 - Afficher le texte descriptif en dessous de chaque photo (1h).
 - Ajouter le texte dans la db (1h).
 
+# Nathan
 ## User Story n°?: Intégration image
 ### Description:
 En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin  avoir un aperçu des fonctionnalités du site
@@ -56,6 +58,7 @@ Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la te
 ### Valeur
 2/5
 
+# Mickael
 ## US05 : Filtre
 En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peintures d'autres utilisateurs en fonction de critères spécifiques afin de m'y retrouver plus facilement dans mes recherches.
 
@@ -85,6 +88,7 @@ Filtres :
 *	Nombres Likes et commentaires
 *	Dessins ou peintures
 
+# Raphael
 ## User Story n°?: aimer un post
 
 En tant qu’utilisateur connecté, j’aimerais pouvoir aimer un post afin de pouvoir donner du soutien aux postes que j’apprécie. 
