@@ -23,7 +23,7 @@ afin de d'apporter des informations supplémentaires.
 - Afficher le texte descriptif en dessous de chaque photo (1h).
 - Ajouter le texte dans la db (1h).
 
-## user Story n°?: Intégration image
+## User Story n°?: Intégration image
 ### Description:
 En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin  avoir un aperçu des fonctionnalités du site
 
