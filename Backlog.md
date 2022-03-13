@@ -47,8 +47,21 @@ Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la te
 En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin  avoir un aperçu des fonctionnalités du site
 
 ## US??: Intégrer une image
-### Description:
-En tant qu'utilisateur connecté, je souhaites pouvoir ajouter une image afin de la partager.
+### En tant qu’utilisateur connecté, je veux pouvoir ajouter une image sur le site afin de la partager aux autres utilisateurs.
+
+###Importance élevée.
+
+### Description : Lorsqu’un utilisateur est connecté sur le site, il doit pouvoir ajouter une image via un bouton sur le site pour partager l’image avec les autres utilisateurs du site.
+
+![](https://i.goopics.net/3klol4.png)
+
+### Critère d’acceptation : La fonctionnalité est validée lorsque l’utilisateur, lorsqu’il est connecté au site, peut ajouter une image qu’il possède sur le site et que cette image est enregistrée.
+### Tâches qui la composent :
+* Créé un bouton « ajouter » sur une page du site (30m)
+* Ajouter en DB l’utilisateur qui a ajouté l’image ainsi que l’image elle-même(2h)
+* A chaque ouverture du site, récupérer les images en DB et les affiches (1h)
+
+
 
 ## US??: Intégration d'une description
 ### Description:
