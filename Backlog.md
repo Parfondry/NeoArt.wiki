@@ -57,6 +57,35 @@ Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la te
 2/5
 <br><br><br>
 
+## US05 : Filtre (Le 5 donne la priorité)
+En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peintures d'autres utilisateurs en fonction de critères spécifiques afin de m'y retrouver plus facilement dans mes recherches.
+
+### Description :
+Cette fonctionnalité permettra aux utilisateurs de filtrer les images en fonction de différents critères.
+
+### Prérequis :
+•	Base de données.
+•	API
+•	Serveur backend opérationnel.
+
+
+### Critères d'acceptation :  
+•	L'utilisateur doit pouvoir choisir des mots-clés.
+•	L'utilisateur doit pouvoir sélectionner une date particulière.
+•	L'utilisateur doit avoir un auto-complétions.
+
+### Etapes :
+
+US05 :01 Création d'une barre de recherche (2h)
+US05 :02 Création des filtres(4h)
+Filtres :  
+•	Catégories
+•	Dates 
+•	Localisation
+•	Nombres Likes et commentaires
+•	Dessins ou peintures
+
+
 # User Story
 
 # Description des User Story
