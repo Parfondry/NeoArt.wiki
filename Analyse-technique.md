@@ -27,6 +27,8 @@ Au niveau de python, nous avons vu que flask et django existe, les performances 
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
 
+![](https://i.goopics.net/6b8u0g.jpg)
+
 3. Diagramme de classes UML
 
 [Diagramme de classes] 
