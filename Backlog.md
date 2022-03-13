@@ -1,10 +1,8 @@
 # Liste des utilisateurs
 
-* Administrateur : [Explication du métier]
-
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
-
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Le visiteur : C'est un utilisateur non-connecté, il peut simplement voir ce qu'y se trouve sur le site mais ne peut interagir avec rien.
+* L'utilisateur connecté : Il peut ajouter des réactions, commentaires et discuter avec les autres utilisateurs connectés.
+* Le Staff : Ils vérifient si les images et commentaires postés sont acceptables et garde le site accessibles au plus grand nombre d'utilisateurs. 
 
 # User Stories
 
