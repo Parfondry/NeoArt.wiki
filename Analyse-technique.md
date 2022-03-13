@@ -10,13 +10,18 @@
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+Pour le back-end, nous avons choisi NodeJS car cette environnement possède une communauté immense et très présente, elle est également codé en javascript ce qui nous permet de ne pas apprendre un langage supplémentaire et d'utiliser le même langage pour le backend que le front end. Énormément de site utilise NodeJS et elle s'allie très bien avec React.
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+NodeJs est un système single thread non bloquant ce qui veut dire qu'il va traiter les requêtes qu'il reçoit une à la fois mais vu qu'il n'est pas bloquant il n'attend pas qu'une requête soit finie pour commencer à traiter la suivante.
+
+Pour finir, le nombre conséquent de package nous permet d'avoir accès a de nombreuses fonctionnalité facilement pour réaliser notre application.
+
+Nous l'avons préféré à d'autre technologie comme PHP ou python, premièrement car nous voulions travailler dans un seul language, pour éviter au membre de groupe de devoir faire plusieurs formations.
+
+Nous connaissons les avantages du PHP par exemple la prise en charge du PHP par tous les services d'hébergement internet, ou même sa prise en charge de frameworks et de CMS (wordpress,  drupal, framework symphony) plus importante que NodeJs. Cependant PHP ne favorisent pas les intéractions entre les utilisateurs et le serveur, NodeJs peut remplir cette fonction. 
+
+Au niveau de python, nous avons vu que flask et django existe, les performances et la sécurité de python sont meilleures en générales que celles de NodeJs, mais Django est plus complexe et offre moins de liberté au développeur.  
+
 
 2. Organisation du code
 
