@@ -15,6 +15,8 @@ Nous avons prévu un rendez-vous avec le client toutes les deux semaines pour su
 
 3. Description du besoin
 
+Le besoin de notre client est de pouvoir partager les photos d'oeuvres autrement que sur des réseaux sociaux non spécialisé. Partager les oeuvres personnelles ou juste des oeuvres qu'il aime avec d'autres amateurs d'arts qu'il soit amateur ou professionel. Sur les réseaux non spécialisé, il est difficile de trouver et partager avec d'autres amateurs proches car ils sont noyés dans la masse de contenue.
+
 4. Objectif / valeur ajoutée du projet pour le client
 
 5. Contraintes
