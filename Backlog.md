@@ -41,7 +41,7 @@ Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la te
 - Ajouter le texte dans la db (1h).
 
 # Nathan
-## User Story n°?: Intégration image
+## User Story n°2: Intégration image
 ### Description:
 En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin  avoir un aperçu des fonctionnalités du site
 
