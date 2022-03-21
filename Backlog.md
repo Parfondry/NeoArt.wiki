@@ -81,7 +81,8 @@ La fonctionnalités sera ajouté sur la page d'accueil du site en haut, elle ser
 *	L'utilisateur doit avoir un auto-complétions.
 
 ### Priorité & complexité:
-3/5, haute priorité , 3/5 pour la difficulté
+3/5, priorité moyenne , 3/5 pour la difficulté
+La valeur pour le client sera de plus en plus importante avec le temps car augmentation des données présentes. 
 
 ### Etapes :
 
