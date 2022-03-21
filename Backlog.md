@@ -19,6 +19,8 @@ afin de d'apporter des informations supplémentaires.
 
 ![](https://i.goopics.net/2yv8c7.png)
 
+### Complexité
+2/5
 ### Technical Tasks
 - Créer le pop-up qui demande le texte descriptif (30 min).
 - Afficher le texte descriptif en dessous de chaque photo (1h).
