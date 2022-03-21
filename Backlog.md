@@ -141,6 +141,9 @@ Un bouton avec une icône de cœur qui quand activée va aller incrémenter un c
 ## US1: accueil
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir ajouter un descriptif sous l'image que je poste afin d'y apporter des informations.
+
+https://cdn.discordapp.com/attachments/953651929718853672/953651971368316978/Illustration_sans_titre.png
+
 ### Critère d'acceptation:
 - L'utilisateur veut pouvoir voir le logo et le nom du site
 - La page doit être clair et compréhensible facilement 
