@@ -19,10 +19,20 @@ afin de d'apporter des informations supplémentaires.
 
 ![](https://i.goopics.net/2yv8c7.png)
 
+### Critères de validation
+Le texte descriptif doit être introduit par l’utilisateur qui a posté l’image et doit être visible pour tous les utilisateurs qui voient cette image.
+Si l’utilisateur n’introduit pas de texte, un message d’alerte apparaît à l’écran.
+Si l’utilisateur introduit un texte trop long, un message d’alerte apparaît à l’écran.
+Si l’utilisateur ne souhaite pas ajouter de texte descriptif, il peut cliquer sur un bouton ‘pas de description’. l’image ne sera donc pas accompagnée d’une description.
+Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la texte descriptif s’envoie en même temps que l’image et sera visible par les autres utilisateurs.
+
+
+### Estimation de la durée
+2h30
+### Valeur
+2/5
 ### Complexité
 2/5
-### Valeur
-3/5
 ### Technical Tasks
 - Créer le pop-up qui demande le texte descriptif (30 min).
 - Afficher le texte descriptif en dessous de chaque photo (1h).
@@ -48,19 +58,6 @@ En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil 
 * Ajouter en DB l’utilisateur qui a ajouté l’image ainsi que l’image elle-même(2h)
 * A chaque ouverture du site, récupérer les images en DB et les affiches (1h)
 
-
-### Critères de validation
-Le texte descriptif doit être introduit par l’utilisateur qui a posté l’image et doit être visible pour tous les utilisateurs qui voient cette image.
-Si l’utilisateur n’introduit pas de texte, un message d’alerte apparaît à l’écran.
-Si l’utilisateur introduit un texte trop long, un message d’alerte apparaît à l’écran.
-Si l’utilisateur ne souhaite pas ajouter de texte descriptif, il peut cliquer sur un bouton ‘pas de description’. l’image ne sera donc pas accompagnée d’une description.
-Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la texte descriptif s’envoie en même temps que l’image et sera visible par les autres utilisateurs.
-
-
-### Estimation de la durée
-2h30
-### Valeur
-2/5
 
 # Mickael
 ## US05 : Filtre
