@@ -21,6 +21,12 @@ Le besoin de notre client est de pouvoir partager les photos d'oeuvres autrement
 
 5. Contraintes
 
+# Types d'utilisateurs
+
+- Le visiteur: C'est un utilisateur non-connecté, il peut simplement voir ce qu'y se trouve sur le site mais ne peut interagir avec rien.
+- L'utilisateur connecté: il peut ajouter des réactions, commentaires et discuter avec les autres utilisateurs connectés.
+- Le Staff: Ils vérifient si les images et commentaires postés sont acceptable et garde le site accessible au plus grand nombre d'utilisateurs.
+
 # Contacts avec le client
 
 1. Organisation des interactions
