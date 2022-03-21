@@ -79,6 +79,9 @@ Cette fonctionnalité permettra aux utilisateurs de filtrer les images en foncti
 *	L'utilisateur doit pouvoir sélectionner une date particulière.
 *	L'utilisateur doit avoir un auto-complétions.
 
+### Priorité & complexité:
+3/5, haute priorité , 2/5 pour la difficulté
+
 ### Etapes :
 
 * US07.1 : 01 Création d'une barre de recherche (2h)
