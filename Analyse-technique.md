@@ -91,21 +91,21 @@ Nous avons aussi pensé à PostgreSQL qui est reconnu pour être meilleur que sq
 <td> 
   - Un framework complet avec une architecture élégante<br>
   - Une documentation très étoffée qui permet aux développeurs de trouver toutes les informations nécessaires rapidement<br>
-  - Une grande communauté, qui permet toujours de pouvoir poser des questions en cas de blocage
-  - Des améliorations constantes et régulières (compilation inférieure à 3 secondes pour Angular 5)
+  - Une grande communauté, qui permet toujours de pouvoir poser des questions en cas de blocage<br>
+  - Des améliorations constantes et régulières (compilation inférieure à 3 secondes pour Angular 5)<br>
   - L’association bidirectionnelle de données, qui répercute les effets de chaque modification mineure des données, supprime le besoin de synchronisation 
-    supplémentaire des données de la vue et du modèle, et minimise les risques d’erreurs
+    supplémentaire des données de la vue et du modèle, et minimise les risques d’erreurs<br>
   - Modèle MVVM (Model – View- View Model), qui permet aux développeurs de travailler séparément sur la même section d’application en utilisant le même 
-    ensemble de données
-  - Un moteur de DI (injection de dépendances)
-  - Les avantages du TypeScript : vérification statique et opérationnelle de la saisie, fonctions de saisie très performantes
+    ensemble de données<br>
+  - Un moteur de DI (injection de dépendances)<br>
+  - Les avantages du TypeScript : vérification statique et opérationnelle de la saisie, fonctions de saisie très performantes<br>
 
 <td>
- - Lourdeur du langage, complexité de la syntaxe
- - Spécificités du TypeScript, qui a une courbe d’apprentissage difficile
- - L’impossibilité de changer de framework en cours de route : une application doit être développée en Angular du début à la fin
+ - Lourdeur du langage, complexité de la syntaxe<br>
+ - Spécificités du TypeScript, qui a une courbe d’apprentissage difficile<br>
+ - L’impossibilité de changer de framework en cours de route : une application doit être développée en Angular du début à la fin<br>
  - Problèmes de migration d’une version à une autre. Les montées en version sont particulièrement difficiles (bien que Angular 4, 5 et 6 soient désormais 
-   rétro-compatibles)
+   rétro-compatibles)<br>
 </td>
 
 </tr>
@@ -114,19 +114,19 @@ Nous avons aussi pensé à PostgreSQL qui est reconnu pour être meilleur que sq
 
 <td>
  - Beaucoup plus facile à apprendre qu’Angular. React exige de bien revoir ses bases en HTML et ne réclame pas de syntaxe complexe comme l’apprentissage 
-   du TypeScript
- - Malgré cela, React est centré sur JavaScript en encapsulant le HTML dans JS. Angular est plus centré sur HTML, qui est moins robuste
- - Flexibilité et responsiveness (intégration très rapide pour mobile via React Native)
+   du TypeScript<br>
+ - Malgré cela, React est centré sur JavaScript en encapsulant le HTML dans JS. Angular est plus centré sur HTML, qui est moins robuste<br>
+ - Flexibilité et responsiveness (intégration très rapide pour mobile via React Native)<br>
  - Une véritable boîte à outils offrant un très large choix aux développeurs
-   100% Open Source, beaucoup d’améliorations et de contributions régulières de la communauté des développeurs
+   100% Open Source, beaucoup d’améliorations et de contributions régulières de la communauté des développeurs<br>
  - Réduction du nombre d’opérations sur le DOM (Document Object Model), optimisation et accélération du processus de mises à jour (très utile pour les 
-   grosses bases de données)
+   grosses bases de données)<br>
 </td>
 
 <td> 
- - Très peu de documentation officielle
- - Pas de moteur pour injection de dépendances
- - Malgré la légèreté de la syntaxe, React requiert une connaissance approfondie pour intégrer l’interface utilisateur au framework MVC.
+ - Très peu de documentation officielle<br>
+ - Pas de moteur pour injection de dépendances<br>
+ - Malgré la légèreté de la syntaxe, React requiert une connaissance approfondie pour intégrer l’interface utilisateur au framework MVC.<br>
 </td>
 
 </tr>
@@ -134,24 +134,24 @@ Nous avons aussi pensé à PostgreSQL qui est reconnu pour être meilleur que sq
 <td>C. Vue</td>
 <td>
  - HTML optimisé. Vue.js a de nombreuses caractéristiques similaires avec Angular et cela peut aider à optimiser la gestion des blocs HTML avec une 
-  utilisation de différents composants.
- - Documentation détaillée
+  utilisation de différents composants.<br>
+ - Documentation détaillée<br>
  - Adaptabilité. Il fournit une période de transition rapide d’un autre framework à Vue.js, en raison de la similitude avec Angular et React en termes de 
-   conception et d’architecture.
- - Intégration impressionnante
- - Grande échelle. Vue.js peut aider à développer de très grands gabarits réutilisables qui peuvent être réalisés sans temps supplémentaire
+   conception et d’architecture.<br>
+ - Intégration impressionnante<br>
+ - Grande échelle. Vue.js peut aider à développer de très grands gabarits réutilisables qui peuvent être réalisés sans temps supplémentaire<br>
  - Petite taille. Vue.js peut peser environ 30Ko en gardant sa vitesse et sa flexibilité qui permet d’atteindre de bien meilleures performances par 
-   rapport aux autres frameworks.
- - Ne nécessite aucune connaissance supplémentaire : HTML et JavaScript feront le travail.
+   rapport aux autres frameworks.<br>
+ - Ne nécessite aucune connaissance supplémentaire : HTML et JavaScript feront le travail.<br>
 </td>
 <td>
- - Manque de ressources
- - Il peut y avoir des problèmes d’intégration dans d’énormes projets
+ - Manque de ressources<br>
+ - Il peut y avoir des problèmes d’intégration dans d’énormes projets<br>
  - Antécédents chinois. Dans la mesure où Vue.js a un peu d’historiques chinois, beaucoup d’éléments et de descriptions sont encore en chinois, 
-   néanmoins, de plus en plus de matériaux sont traduits en anglais.
+   néanmoins, de plus en plus de matériaux sont traduits en anglais.<br>
  - Étant donné que Vue est relativement plus récent, il n’y a pas autant de développeurs qui ont beaucoup d’expérience avec ce framework. Les mises à 
-   jour fréquentes obligent les développeurs à réapprendre.
- - Vue dispose de moins de plugins que React ou Angular. Vue n’a pas beaucoup de plugins communs sur lesquels s’appuient de nombreux développeurs.
+   jour fréquentes obligent les développeurs à réapprendre.<br>
+ - Vue dispose de moins de plugins que React ou Angular. Vue n’a pas beaucoup de plugins communs sur lesquels s’appuient de nombreux développeurs.<br>
 </td>
 
 
