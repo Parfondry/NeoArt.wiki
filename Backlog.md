@@ -67,6 +67,7 @@ En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peinture
 
 ### Description :
 Cette fonctionnalité permettra aux utilisateurs de filtrer les images en fonction de différents critères.
+La fonctionnalités sera ajouté sur la page d'accueil du site en haut, elle sera représentée sous forme d'un logo loupe qui fera apparaitre une zone de texte quand appuyé.
 
 ### Prérequis :
 *	Base de données.
@@ -85,8 +86,8 @@ Cette fonctionnalité permettra aux utilisateurs de filtrer les images en foncti
 ### Etapes :
 
 * US07.1 : 01 Création d'une barre de recherche (2h30)
-          * Création d'un logo loupe sur le page d'accueil(1H)
-          * Zone de texte déroulante quand logo appuyé(1h30)
+* Création d'un logo loupe sur le page d'accueil(1H)
+* Zone de texte déroulante quand logo appuyé(1h30)
 * US07.2 : 02 Création des filtres(4h)
 
 Filtres :  
