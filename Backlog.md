@@ -26,7 +26,7 @@ Si l’utilisateur introduit un texte trop long, un message d’alerte apparaît
 Si l’utilisateur ne souhaite pas ajouter de texte descriptif, il peut cliquer sur un bouton ‘pas de description’. l’image ne sera donc pas accompagnée d’une description.
 Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la texte descriptif s’envoie en même temps que l’image et sera visible par les autres utilisateurs.
 
-###Prérequis
+### Prérequis
 - Base de donnée
 - API
 ### Estimation de la durée
