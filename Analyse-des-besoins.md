@@ -25,6 +25,8 @@ Le besoin de notre client est de pouvoir partager les photos d'oeuvres autrement
 
 1. Organisation des interactions
 
+Nous avons prévu un rendez-vous avec le client toutes les deux semaines pour suivre l'avancement du projet.
+
 2. Compte-rendu des contacts avec le client
 
 3. Compte-rendu des contacts avec le client
