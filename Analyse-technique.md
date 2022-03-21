@@ -89,8 +89,8 @@ Nous avons aussi pensé à PostgreSQL qui est reconnu pour être meilleur que sq
 <tr>
 <td>A. Angular</td>
 <td> 
-  -Un framework complet avec une architecture élégante
-  -Une documentation très étoffée qui permet aux développeurs de trouver toutes les informations nécessaires rapidement
+  - Un framework complet avec une architecture élégante<br>
+  - Une documentation très étoffée qui permet aux développeurs de trouver toutes les informations nécessaires rapidement<br>
   - Une grande communauté, qui permet toujours de pouvoir poser des questions en cas de blocage
   - Des améliorations constantes et régulières (compilation inférieure à 3 secondes pour Angular 5)
   - L’association bidirectionnelle de données, qui répercute les effets de chaque modification mineure des données, supprime le besoin de synchronisation 
