@@ -62,7 +62,7 @@ En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil 
 
 
 # Mickael
-## US05 : Filtre
+## US07 : Filtre
 En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peintures d'autres utilisateurs en fonction de critères spécifiques afin de m'y retrouver plus facilement dans mes recherches.
 
 ### Description :
@@ -81,8 +81,8 @@ Cette fonctionnalité permettra aux utilisateurs de filtrer les images en foncti
 
 ### Etapes :
 
-* US05 : 01 Création d'une barre de recherche (2h)
-* US05 : 02 Création des filtres(4h)
+* US07.1 : 01 Création d'une barre de recherche (2h)
+* US07.2 : 02 Création des filtres(4h)
 
 Filtres :  
 *	Catégories
@@ -92,7 +92,7 @@ Filtres :
 *	Dessins ou peintures
 
 # Raphael
-## User Story n°?: aimer un post
+## User Story n°6: aimer un post
 
 En tant qu’utilisateur connecté, j’aimerais pouvoir aimer un post afin de pouvoir donner du soutien aux postes que j’apprécie. 
 
@@ -134,22 +134,78 @@ Un bouton avec une icône de cœur qui quand activée va aller incrémenter un c
 ## US1: accueil
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir ajouter un descriptif sous l'image que je poste afin d'y apporter des informations.
+### Critère d'acceptation:
+- L'utilisateur veut pouvoir voir le logo et le nom du site
+- La page doit être clair et compréhensible facilement 
+- L'utilisateur veut voir un bouton connexion/inscription
+- L'utilisateur veut pouvoir retrouver les informations utiles en bas de page
 
-## US??: Intégration d'une description
-### Description:
-En tant qu'utilisateur connecté, je souhaites pouvoir ajouter un descriptif sous l'image que je poste afin d'y apporter des informations.
-
-## US??: Intégration de réactions
-### Description:
-En tant qu'utilisateur connecté, je souhaites pouvoir mettre une réaction sous une image afin de montrer mon appréciation.
-
-## US??: inscription
+## US3: inscription
 ### Description:
 En tant qu'utilisateur, je  souhaite pouvoir créer un compte sur base d'un formulaire (nom d'utilisateur, mot de passe) afin de pouvoir poster une photo, réagir, mettre un commentaire, ...  
+### Prérequis
+- base de donnée
+- api
+- serveur backend opérationnel
+### Critère d'acceptation:
+- Formulaire opérationnel
+- L'utilisateur doit pouvoir remplir le formulaire et le soumettre
+- Le serveur doit recevoir ce formulaire soumit
 
-## US??: connexion/ déconnexion
+## US4: connexion/ déconnexion
 ### Description:
 En tant qu'utilisateur possédant un compte, je souhaite pouvoir me connecter à celui-ci afin de pouvoir poster, liker, ... et me déconnecter afin d'arrêter la connexion avec le site.
+### Prérequis
+- Base de données
+- API
+- Serveur backend 
+### Critère d'acceptation
+- En entrant son nom de compte ainsi que son mot de passe ce connecte
+- en cliquant sur le bouton déconnexion ferme la connexion du compte sur le site
+- Récupération de mot de passe avec l'option mot de passe oublie ( par mail)
+- connexion avec l'email possible également
+
+## US8: Ajout/modification de tag
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir ajouter ou retiré un tag pour une image déjà poster ou non
+### Prérequis:
+- Base de donnée
+- API
+### Critère d'acceptation
+- Lors de l'ajout d'une image, on propose à l'utilisateur d'ajouter un tag
+- L'utilisateur peut rajouter un tag en cliquant sur une image qu'il a déjà posté
+
+
+## US9: Suppression d'une image
+### Description:
+En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un post que j'ai fait précédemment
+### Prérequis
+- API
+- Base de donnée
+### Critère d'acceptation 
+- L'utilisateur peut cliquer sur un bouton 'supprimer le post' lorsqu'il fait un clic droit sur une image qu'il a posté
+- Après cela, le post est supprimer de la base de donnée
+
+## US10: Suppression d'un commentaire
+### Description:
+En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un commentaire que j'ai poster
+### Prérequis
+- API
+- Base de donnée
+### Critères d'acceptation
+- Lorsqu'il fait un clic droit sur un de ses commentaires, l'utilisateur peut cliquer sur 'supprimer le commentaire'
+- Celui-ci sera supprimé de la base de donnée
+
+## US11: Suppression de compte
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir supprimer mon compte personnel
+### Prérequis
+- API
+- Base de donnée
+### Critères d'acceptation 
+- En cliquant sur le logo profil, l'utilisateur accède à celui-ci, il peut cliquer sur un bouton 'supprimer mon profil'
+- lors de la suppression du profil, celui-ci est retiré de la base de donnée, l'utilisateur pourra en recréer un autre si il le souhaite
+
 
 ## US??: Intégration commentaire
 ### Description:
@@ -159,9 +215,7 @@ En tant qu'utilisateur connecter, je souhaites pouvoir ajouter des commentaires 
 ### Description:
 En tant que visiteur, je souhaites pouvoir rechercher des image par des tags afin de trouver des image plus facilement
 
-## US??: Ajout/modification de tag
-### Description:
-En tant qu'utilisateur connecté, je souhaites pouvoir ajouter ou retiré un tag pour une image déjà poster ou non
+
 
 ## US??: Barre de recherche
 ### Description:
@@ -171,17 +225,10 @@ En tant que visiteur, je souhaites pouvoir rechercher des mots clé dans un barr
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir signaler un post ne respectant pas les conditions d'utilisations
 
-## US??: Suppression d'une image
-### Description:
-En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un post que j'ai fait précédemment
 
-## US??: Suppression de compte
-### Description:
-En tant qu'utilisateur connecté, je souhaites pouvoir supprimer mon compte personnel
 
-## US??: Suppression d'un commentaire
-### Description:
-En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un commentaire que j'ai poster
+
+
 
 ## US??: Chat en direct
 ### Description:
