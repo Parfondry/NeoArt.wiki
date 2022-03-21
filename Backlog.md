@@ -69,6 +69,8 @@ En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peinture
 Cette fonctionnalité permettra aux utilisateurs de filtrer les images en fonction de différents critères.
 La fonctionnalités sera ajouté sur la page d'accueil du site en haut, elle sera représentée sous forme d'un logo loupe qui fera apparaitre une zone de texte quand appuyé.
 
+https://cdn.discordapp.com/attachments/953651929718853672/953651971368316978/Illustration_sans_titre.png
+
 ### Prérequis :
 *	Base de données.
 *	API
@@ -153,6 +155,9 @@ https://cdn.discordapp.com/attachments/953651929718853672/953651971368316978/Ill
 ## US3: inscription
 ### Description:
 En tant qu'utilisateur, je  souhaite pouvoir créer un compte sur base d'un formulaire (nom d'utilisateur, mot de passe) afin de pouvoir poster une photo, réagir, mettre un commentaire, ...  
+
+https://cdn.discordapp.com/attachments/953651929718853672/953651999415599184/Illustration_sans_titre.png
+
 ### Prérequis
 - base de donnée
 - api
@@ -165,6 +170,9 @@ En tant qu'utilisateur, je  souhaite pouvoir créer un compte sur base d'un form
 ## US4: connexion/ déconnexion
 ### Description:
 En tant qu'utilisateur possédant un compte, je souhaite pouvoir me connecter à celui-ci afin de pouvoir poster, liker, ... et me déconnecter afin d'arrêter la connexion avec le site.
+
+https://cdn.discordapp.com/attachments/953651929718853672/953652025206394880/Illustration_sans_titre.png
+
 ### Prérequis
 - Base de données
 - API
