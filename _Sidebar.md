@@ -7,6 +7,7 @@
 2. [Analyse des besoins](https://github.com/Parfondry/Dev-Web-2022/wiki/Analyse-des-besoins)
    - [Description](https://github.com/Parfondry/Dev-Web-2022/wiki/Analyse-des-besoins#description-générale-du-projet)
    - [Contacts client](https://github.com/Parfondry/Dev-Web-2022/wiki/Analyse-des-besoins#contacts-avec-le-client)
+   - [Backlog](https://github.com/Parfondry/NeoArt/wiki/Backlog)
    - [Description us](https://github.com/Parfondry/NeoArt/wiki/Description-us)
    - [Conception UI](https://github.com/Parfondry/Dev-Web-2022/wiki/Analyse-des-besoins#conception-de-lui)
 3. [Analyse technique](https://github.com/Parfondry/Dev-Web-2022/wiki/Analyse-technique)
