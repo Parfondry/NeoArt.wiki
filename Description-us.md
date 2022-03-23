@@ -145,6 +145,8 @@ Un bouton avec une icône de cœur qui quand activée va aller incrémenter un c
 # US1:accueil
 ### Description:
 En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin avoir un aperçu des fonctionnalités du site
+### Description détaillée:
+Lorsque l'utilisateur entre dans le site, celui-ci arrive sur une page d'accueil 
 Valeur: 5/5
 Complexité: 3/5
 
@@ -163,6 +165,8 @@ https://cdn.discordapp.com/attachments/953651929718853672/953651971368316978/Ill
 # US3:inscription
 ### Description:
 En tant qu'utilisateur, je  souhaite pouvoir créer un compte sur base d'un formulaire (nom d'utilisateur, mot de passe) afin de pouvoir poster une photo, réagir, mettre un commentaire, ... 
+### Description détaillée:
+En cliquant sur un bouton 'inscription', l'utilisateur arrive sur une nouvelle page contenant un formulaire lui proposant de s'inscrire sur base d'un nom d'utilisateur et d'un mot de passe. Il possèdera après cela un compte.
 Valeur: 3/5
 Complexité: 3/5 
 
@@ -180,6 +184,8 @@ https://cdn.discordapp.com/attachments/953651929718853672/953651999415599184/Ill
 # US4:connexion/ déconnexion
 ### Description:
 En tant qu'utilisateur possédant un compte, je souhaite pouvoir me connecter à celui-ci afin de pouvoir poster, liker, ... et me déconnecter afin d'arrêter la connexion avec le site.
+### Description détaillée:
+En cliquant sur un bouton 'connexion', l'utilisateur arrive sur une nouvelle page contenant un formulaire lui proposant de se connecter sur base de son nom d'utilisateur et de son mot de passe. Lorsqu'il est connecter, l'utilisateur peut se déconnecter de son compte en cliquant sur un bouton 'déconnexion'.
 Valeur: 3/5
 Complexité: 3/5
 
@@ -198,6 +204,8 @@ https://cdn.discordapp.com/attachments/953651929718853672/953652025206394880/Ill
 # US8:Ajout/modification de tag
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir ajouter ou retiré un tag pour une image déjà poster ou non
+### Description détaillée:
+Le site propose à l'utilisateur d'ajouter un tag lorsqu'il poste une image. Il peut également rajouter un tag sur une de ses images déjà posté si il le souhaite en cliquant sur celle-ci.
 Valeur: 2/5
 Complexité: 3/5
 ### Prérequis:
@@ -211,6 +219,8 @@ Complexité: 3/5
 # US9:Suppression d'une image
 ### Description:
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un post que j'ai fait précédemment
+### Description détaillée:
+En faisant un click droit sur un de ses post, puis en cliquant sur 'supprimer le post', l'utilisateur peut supprimer une des images qu'il a posté.
 Valeur: 2/5
 Complexité: 2/5
 ### Prérequis
@@ -223,8 +233,11 @@ Complexité: 2/5
 # US10:Suppression d'un commentaire
 ### Description:
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un commentaire que j'ai poster
+### Description détaillée:
+En faisant un click droit sur un de ses commentaire, puis en cliquant sur 'supprimer le commentaire', l'utilisateur peut supprimer un des commentaires qu'il a posté.
 Valeur: 1/5
 Complexité: 2/5
+
 ### Prérequis
 - API
 - Base de donnée
