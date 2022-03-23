@@ -140,7 +140,7 @@ Un bouton avec une icône de cœur qui quand activée va aller incrémenter un c
 
 # Description des User Story
 
-# US1: accueil
+# US1:accueil
 ### Description:
 En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin avoir un aperçu des fonctionnalités du site
 Valeur: 5/5
@@ -158,7 +158,7 @@ https://cdn.discordapp.com/attachments/953651929718853672/953651971368316978/Ill
 - L'utilisateur veut voir un bouton connexion/inscription
 - L'utilisateur veut pouvoir retrouver les informations utiles en bas de page
 
-# US3: inscription
+# US3:inscription
 ### Description:
 En tant qu'utilisateur, je  souhaite pouvoir créer un compte sur base d'un formulaire (nom d'utilisateur, mot de passe) afin de pouvoir poster une photo, réagir, mettre un commentaire, ... 
 Valeur: 3/5
@@ -175,7 +175,7 @@ https://cdn.discordapp.com/attachments/953651929718853672/953651999415599184/Ill
 - L'utilisateur doit pouvoir remplir le formulaire et le soumettre
 - Le serveur doit recevoir ce formulaire soumit
 
-# US4: connexion/ déconnexion
+# US4:connexion/ déconnexion
 ### Description:
 En tant qu'utilisateur possédant un compte, je souhaite pouvoir me connecter à celui-ci afin de pouvoir poster, liker, ... et me déconnecter afin d'arrêter la connexion avec le site.
 Valeur: 3/5
@@ -193,7 +193,7 @@ https://cdn.discordapp.com/attachments/953651929718853672/953652025206394880/Ill
 - Récupération de mot de passe avec l'option mot de passe oublie ( par mail)
 - connexion avec l'email possible également
 
-# US8: Ajout/modification de tag
+# US8:Ajout/modification de tag
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir ajouter ou retiré un tag pour une image déjà poster ou non
 Valeur: 2/5
@@ -206,7 +206,7 @@ Complexité: 3/5
 - L'utilisateur peut rajouter un tag en cliquant sur une image qu'il a déjà posté
 
 
-# US9: Suppression d'une image
+# US9:Suppression d'une image
 ### Description:
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un post que j'ai fait précédemment
 Valeur: 2/5
@@ -218,7 +218,7 @@ Complexité: 2/5
 - L'utilisateur peut cliquer sur un bouton 'supprimer le post' lorsqu'il fait un clic droit sur une image qu'il a posté
 - Après cela, le post est supprimer de la base de donnée
 
-# US10: Suppression d'un commentaire
+# US10:Suppression d'un commentaire
 ### Description:
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un commentaire que j'ai poster
 Valeur: 1/5
@@ -230,7 +230,7 @@ Complexité: 2/5
 - Lorsqu'il fait un clic droit sur un de ses commentaires, l'utilisateur peut cliquer sur 'supprimer le commentaire'
 - Celui-ci sera supprimé de la base de donnée
 
-# US11: Suppression de compte
+# US11:Suppression de compte
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir supprimer mon compte personnel
 Valeur: 1/5
