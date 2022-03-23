@@ -16,6 +16,8 @@
 En tant qu'utilisateur inscrit, 
 je veux pouvoir disposer d’un texte descriptif pour chaque création que je met en ligne 
 afin de d'apporter des informations supplémentaires.
+### Description détaillée:
+Lorsque l'utilisateur connecté poste une image, le site lui propose d'introduire une description qui sera visible par les autres utilisateurs. Cette description n'est pas obligatoire si l'utilisateur n'en a pas besoin.
 
 ![](https://i.goopics.net/2yv8c7.png)
 
