@@ -11,23 +11,23 @@
 En tant qu'utilisateur inscrit, 
 je veux pouvoir disposer d’un texte descriptif pour chaque création que je met en ligne 
 afin de d'apporter des informations supplémentaires.
-[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#Louis) | [Lien US]
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#Louis)
 
 # Nathan
 ## User Story n°2: Intégration image
 ### Description:
 En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin  avoir un aperçu des fonctionnalités du site
-[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#Nathan) | [Lien US]
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#Nathan)
 
 # Mickael
 ## US07 : Filtre
 En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peintures d'autres utilisateurs en fonction de critères spécifiques afin de m'y retrouver plus facilement dans mes recherches.
-[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#Mickael) | [Lien US]
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#Mickael)
 
 # Raphael
 ## User Story n°6: aimer un post
 En tant qu’utilisateur connecté, j’aimerais pouvoir aimer un post afin de pouvoir donner du soutien aux postes que j’apprécie. 
-[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#Raphael) | [Lien US]
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#Raphael)
 
 <br><br><br>
 
@@ -38,37 +38,37 @@ En tant qu’utilisateur connecté, j’aimerais pouvoir aimer un post afin de p
 ## US1: accueil
 ### Description:
 En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin avoir un aperçu des fonctionnalités du site.
-[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US1:accueil) | [Lien US]
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US1:accueil)
 
 ## US3: inscription
 ### Description:
 En tant qu'utilisateur, je  souhaite pouvoir créer un compte sur base d'un formulaire (nom d'utilisateur, mot de passe) afin de pouvoir poster une photo, réagir, mettre un commentaire, ... 
-[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US3:inscription) | [Lien US]
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US3:inscription)
 
 ## US4: connexion/ déconnexion
 ### Description:
 En tant qu'utilisateur possédant un compte, je souhaite pouvoir me connecter à celui-ci afin de pouvoir poster, liker, ... et me déconnecter afin d'arrêter la connexion avec le site.
-[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US4:connexion/déconnexion) | [Lien US]
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US4:connexion/déconnexion)
 
 ## US8: Ajout/modification de tag
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir ajouter ou retiré un tag pour une image déjà poster ou non
-[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US8:Ajout/modification) | [Lien US]
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US8:Ajout/modification)
 
 ## US9: Suppression d'une image
 ### Description:
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un post que j'ai fait précédemment
-[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US9:Suppression d'une image) | [Lien US]
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US9:Suppression d'une image)
 
 ## US10: Suppression d'un commentaire
 ### Description:
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un commentaire que j'ai poster
-[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US10:Suppression d'un commentaire) | [Lien US]
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US10:Suppression d'un commentaire)
 
 ## US11: Suppression de compte
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir supprimer mon compte personnel
-[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US11:Suppression de compte) | [Lien US]
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US11:Suppression de compte)
 
 ## US??: Intégration commentaire
 ### Description:
