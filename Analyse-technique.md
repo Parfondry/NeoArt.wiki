@@ -1,8 +1,10 @@
 # Architecture 
 
-[Schéma représentant l'architecture de l'application Web]
+![](https://i.goopics.net/wwb2xj.png)
 
-[Explication textuelle du schéma]
+Un utilisateur connecté interagit depuis son pc ou son téléphone avec la base de données en postant une image (qui sera stocké sur la base de données) ou bien en postant un commentaire, … Il récupère les posts déjà stockés en base de données lorsqu’il navigue dans le site. Un utilisateur non connecté ne peut que voir les posts des autres utilisateurs, donc voir les données qui ont été écrites dans la base de données (requête GET)
+Seul un utilisateur connecté peut donc ‘écrire’ (requête POST) dans la base de données.
+
 
 # Backend
 
