@@ -68,23 +68,12 @@ Cette api nous permettra de récupérer toutes les informations sur une images e
 
 L'url ressemblerait à 127.0.0.1:3000/images?id=[id]
 
-### GET images by categorie
-
-Cette api nous permettra de faire le tri des images en fonction de leur catégorie d'appartenance (les tags seront ici des espèces d'animaux, ou le type d'animal)
-
-L'url ressemblerait à 127.0.0.1:3000/images?tag=[categorie]
-
-### GET latitude, longitude by id_images
-
-La latitude et longitude seront stockées dans le même tableau que l'image, cependant, le get ici sera peut-être différent d'un get images by latitude, longitude en fonction de la manière dont on aura besoin de celles-ci pour l'affichage des points de coordonnées sur la carte.
-
-leurs url respective seront: 127.0.0.1:3000/latitude?idImg=[id] et 127.0.0.1:3000/longitude?idImg=[id]
 
 ### GET likes, coms by id_image
 
 Ici nous rassemblons les deux Get en un ensemble car ils ont la même fonction. Ils permettent l'affichage des likes ou des commentaires sur une image en fonction de son id.
  
-Nous avons séparer ces deux fonction de la catégorie get images car nous pensons qu'il vaut mieux stocker les commentaires et les likes sur des tables différentes au tableau photo pour éviter de devoir faire une update sur le tableau à chaque commentaire ou chaque like.
+Nous avons séparer ces deux fonction de la catégorie get images car nous pensons qu'il vaut mieux stocker les commentaires et les likes sur des tables différentes au tableau des images pour éviter de devoir faire une update sur le tableau à chaque commentaire ou chaque like.
 chaque like et commentaire auront leur id ce qui nous permettra de pouvoir les supprimer ou de pouvoir les modifier facilement. 
 
 Leurs url respective seront: 127.0.0.1:3000/like?idImg=[id] et 127.0.0.1:3000/com?idImg=[id]
