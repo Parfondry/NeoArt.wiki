@@ -137,7 +137,7 @@ Nous avons aussi pensé à PostgreSQL qui est reconnu pour être meilleur que sq
 
 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
+![](https://i.goopics.net/sj92kk.png)
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 
