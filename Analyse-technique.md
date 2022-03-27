@@ -48,7 +48,7 @@ L'utilisateur interagis avec un ordinateur. Sur celui-ci, l'utilisateur retrouve
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
+[Lien vers la liste des endpoints documentés](https://github.com/Parfondry/NeoArt/wiki/Documentation-de-l'API)
 
 # Base de données : MySql
 
