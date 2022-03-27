@@ -101,14 +101,13 @@ L'url ressemblerait à 127.0.0.1:3000/inscription et devra recevoir en paramètr
 
 ### POST image
 
-Cette api nous permettra de stocker l'image dans la base de donnée ainsi que des informations complémentaire comme sa catégorie (espèce vivante ou type d'animal), ainsi que la longitude et la latitude de l'endroit ou à été pris la photo ou enfin l'id de l'utilisateur qui veut poster cette image
+Cette api nous permettra de stocker l'image dans la base de donnée ainsi que des informations complémentaire comme sa catégorie, description ainsi que l'id de l'utilisateur qui veut poster cette image
 
 L'url ressemblerait à 127.0.0.1:3000/image et aura besoin de recevoir en paramètre:
 - idUtilisateur
 - [image] , la photo littérallement
 - idCategorie, pour savoir dans quelle catégorie on doit la placer 
-- Longitude 
-- latitude
+
 
 ### POST categorie 
 
