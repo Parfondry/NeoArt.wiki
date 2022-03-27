@@ -54,6 +54,14 @@ Nous avons prévu un rendez-vous avec le client toutes les deux semaines pour su
 
 [Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
 
+Concernant la page d'accueil de notre site, nous avons décidé de la diviser en plusieurs sections distincte.
+
+Premièrement, la barre de navigation que nous avons placé tout en haut du site car c'est l'élément qui permet de changer de page sur notre site. Dans cette barre de navigation, nous retrouvons le logo tout à gauche permettant, au clic, de revenir sur la page d'accueil, des icones placé au centre de celle-ci permettant de naviguer entre les différentes pages avec juste en dessous, une barre de recherche permettant de trier les images par thème ou utilisateurs et tout à droite, nous pouvons retrouver les boutons permettant de s'inscrire ou de se connecter ainsi qu'une image donnant accès au profil de l'utilisateur.
+
+Ensuite, nous avons une section centrale sur le site reprenant les images stocké en base de donnée avec sous chacune d'elle, les différents commentaires rédigés par les utilisateurs. Au dessus de celle-ci, nous avons le pseudo de l'utilisateur ayant posté la photo et lors du survol de l'image, une description de l'image apparait pouvant contenir des informations supplémentaires.
+
+Une troisième section se trouvant sur la droite du site permet de retrouver les différentes suggestions d'utilisateurs ou de thèmes en lien avec les images accessible sur le site.
+
 2. Design 
 
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
