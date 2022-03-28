@@ -23,15 +23,16 @@ En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil 
 
 # Mickael
 ## US07 : Filtre
+### Description
 En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peintures d'autres utilisateurs en fonction de critères spécifiques afin de m'y retrouver plus facilement dans mes recherches.
 [Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#Mickael)
 
 # Raphael
 ## User Story n°6: aimer un post
+### Description
 En tant qu’utilisateur connecté, j’aimerais pouvoir aimer un post afin de pouvoir donner du soutien aux postes que j’apprécie. 
 [Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#Raphael)
 
-<br><br><br>
 
 # User Story
 
