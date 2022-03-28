@@ -47,7 +47,7 @@ Lorsque l’utilisateur clique sur un bouton ‘ajouter la description’, la te
 ### Description:
 En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin  avoir un aperçu des fonctionnalités du site
 
-## US??: Intégrer une image
+## US: Intégrer une image
 ### En tant qu’utilisateur connecté, je veux pouvoir ajouter une image sur le site afin de la partager aux autres utilisateurs.
 
 ### Importance élevée.
@@ -148,6 +148,7 @@ Un bouton avec une icône de cœur qui quand activée va aller incrémenter un c
 En tant qu'utilisateur, je souhaites pouvoir avoir accès à une page d'accueil afin avoir un aperçu des fonctionnalités du site
 ### Description détaillée:
 Lorsque l'utilisateur entre dans le site, celui-ci arrive sur une page d'accueil 
+### Valeur:
 Valeur: 5/5
 Complexité: 3/5
 
@@ -169,6 +170,7 @@ https://cdn.discordapp.com/attachments/953651929718853672/953651971368316978/Ill
 En tant qu'utilisateur, je  souhaite pouvoir créer un compte sur base d'un formulaire (nom d'utilisateur, mot de passe) afin de pouvoir poster une photo, réagir, mettre un commentaire, ... 
 ### Description détaillée:
 En cliquant sur un bouton 'inscription', l'utilisateur arrive sur une nouvelle page contenant un formulaire lui proposant de s'inscrire sur base d'un nom d'utilisateur et d'un mot de passe. Il possèdera après cela un compte.
+### Valeur:
 Valeur: 3/5
 Complexité: 3/5 
 
@@ -189,6 +191,7 @@ https://cdn.discordapp.com/attachments/953651929718853672/953651999415599184/Ill
 En tant qu'utilisateur possédant un compte, je souhaite pouvoir me connecter à celui-ci afin de pouvoir poster, liker, ... et me déconnecter afin d'arrêter la connexion avec le site.
 ### Description détaillée:
 En cliquant sur un bouton 'connexion', l'utilisateur arrive sur une nouvelle page contenant un formulaire lui proposant de se connecter sur base de son nom d'utilisateur et de son mot de passe. Lorsqu'il est connecter, l'utilisateur peut se déconnecter de son compte en cliquant sur un bouton 'déconnexion'.
+### Valeur:
 Valeur: 3/5
 Complexité: 3/5
 
@@ -204,12 +207,52 @@ https://cdn.discordapp.com/attachments/953651929718853672/953652025206394880/Ill
 - Récupération de mot de passe avec l'option mot de passe oublie ( par mail)
 - connexion avec l'email possible également
 
+## US6.1: Intégration commentaire
+### Description:
+En tant qu'utilisateur connecter, je souhaites pouvoir ajouter des commentaires a une image afin de pouvoir exprimer mon avis a propos d'une image.
+### Description détaillée:
+En tant qu'utilisateur connecter, je souhaites pouvoir ajouter des commentaires a une image afin de pouvoir exprimer mon avis a propos d'une image.
+### Valeur:
+Valeur: 3/5
+Complexité: 2/5
+
+https://cdn.discordapp.com/attachments/953651929718853672/953652025206394880/Illustration_sans_titre.png
+
+### Prérequis
+- Base de données
+- API
+- Serveur backend 
+### Critère d'acceptation
+- Quand un post est ajouter si un utilisateur appuie sur le bouton like le compteur de like doit être incrémenté de 1 et l’affichage mis à jour avec le nombre de like et la couleur du cœur.
+- Quand l’utilisateur réappuie sur la section, il doit pouvoir modifier son commentaire.
+
+## US7.1: Barre de recherche
+### Description:
+En tant que visiteur, je souhaites pouvoir rechercher des mots clé dans un barre de recherche afin de trouver des post relier a ma recherche
+### Description détaillée:
+En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peintures d'autres utilisateurs en fonction de critères spécifiques afin de m'y retrouver plus facilement dans mes recherches.
+### Valeur:
+Valeur: 2/5
+Complexité: 3/5
+
+https://cdn.discordapp.com/attachments/953651929718853672/953652025206394880/Illustration_sans_titre.png
+
+### Prérequis
+- Base de données
+- API
+- Serveur backend 
+### Critère d'acceptation
+- En entrant des tags/mots clef effectue une sélection d'image approprier 
+- Peux entrée plusieurs tags
+- Auto complétion
+
 # US8
 ## US8: Ajout/modification de tag
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir ajouter ou retiré un tag pour une image déjà poster ou non
 ### Description détaillée:
 Le site propose à l'utilisateur d'ajouter un tag lorsqu'il poste une image. Il peut également rajouter un tag sur une de ses images déjà posté si il le souhaite en cliquant sur celle-ci.
+### Valeur:
 Valeur: 2/5
 Complexité: 3/5
 ### Prérequis:
@@ -226,6 +269,7 @@ Complexité: 3/5
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un post que j'ai fait précédemment
 ### Description détaillée:
 En faisant un click droit sur un de ses post, puis en cliquant sur 'supprimer le post', l'utilisateur peut supprimer une des images qu'il a posté.
+### Valeur:
 Valeur: 2/5
 Complexité: 2/5
 ### Prérequis
@@ -241,6 +285,7 @@ Complexité: 2/5
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un commentaire que j'ai poster
 ### Description détaillée:
 En faisant un click droit sur un de ses commentaire, puis en cliquant sur 'supprimer le commentaire', l'utilisateur peut supprimer un des commentaires qu'il a posté.
+### Valeur:
 Valeur: 1/5
 Complexité: 2/5
 
@@ -255,6 +300,7 @@ Complexité: 2/5
 ## US11: Suppression de compte
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir supprimer mon compte personnel
+### Valeur:
 Valeur: 1/5
 Complexité: 3/5
 ### Prérequis
@@ -264,58 +310,130 @@ Complexité: 3/5
 - En cliquant sur le logo profil, l'utilisateur accède à celui-ci, il peut cliquer sur un bouton 'supprimer mon profil'
 - lors de la suppression du profil, celui-ci est retiré de la base de donnée, l'utilisateur pourra en recréer un autre si il le souhaite
 
-
-## US??: Intégration commentaire
-### Description:
-En tant qu'utilisateur connecter, je souhaites pouvoir ajouter des commentaires a une image afin de pouvoir exprimer mon avis a propos d'une image.
-
-## US??: Filtre par tag
-### Description:
-En tant que visiteur, je souhaites pouvoir rechercher des image par des tags afin de trouver des image plus facilement
-
-
-
-## US??: Barre de recherche
-### Description:
-En tant que visiteur, je souhaites pouvoir rechercher des mots clé dans un barre de recherche afin de trouver des post relier a ma recherche
-
-## US??: Signalement d'un post
+## US12: Signalement d'un post
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir signaler un post ne respectant pas les conditions d'utilisations
+### Description détaillée:
+Pouvoir signal tout commentaire, pour aider a signaler les mauvais comportement
+### Valeur:
+Valeur: 2/5
+Complexité: 2/5
 
+### Prérequis
+- API
+- Base de donnée
+### Critères d'acceptation
+- En cliquant sur report un pop up apparait me demandent la raison du signalement
+- quand fini un pop up de confirmation du signalement apparait
 
-
-
-
-
-## US??: Chat en direct
-### Description:
-En tant qu'utilisateur connecté, je souhaites pouvoir participer a un chat défilant en direct
-
-## US??: Message priver
-### Description:
-En tant qu'utilisateur connecté, je souhaites pouvoir envoie des message priver a un autre utilisateur
-
-## US??: Image de profil
+## US13: Image de profil
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir changer ma photo de profil
+### Description détaillée:
+photo de profile personnel a l'utilisateur
+### Valeur:
+Valeur: 2/5
+Complexité: 1/5
 
-## US??: Information de profil
+### Prérequis
+- API
+- Base de donnée
+### Critères d'acceptation
+- Je peux changer de photo de profil
+
+
+## US14: Information de profil
 ### Description:
 En tant qu'utilisateur connecté, souhaites pouvoir changer les informations sur mon profil
+### Description détaillée:
+A travers le panel du profile pouvoir changer tout information désirer.
+### Valeur:
+Valeur: 3/5
+Complexité: 2/5
 
-## US??: Bannissement
+### Prérequis
+- API
+- Base de donnée
+### Critères d'acceptation
+- Quand je clique sur mon profile me redirige vers le panel de modification
+- Pouvoir modifier les informations
+
+## US15: Bannissement
 ### Description:
 En tant que staff, je souhaites pouvoir bannir les comptes ne respectant pas le conditions d'utilisations 
+### Valeur:
+Valeur: 3/5
+Complexité: 3/5
 
-## US??: Suppression d'un commentaire Staff
+### Prérequis
+- API
+- Base de donnée
+### Critères d'acceptation
+- Pouvoir bannir tout utilisateur en allant sur leur page de profile.
+
+## US16: Suppression d'un commentaire Staff
 ### Description:
 En tant que staff, je souhaites pouvoir supprimer un commentaire ne respectant pas les conditions d'utilisations
+### Valeur:
+Valeur: 3/5
+Complexité: 2/5
 
-## US??: Suppression d'image Staff
+### Prérequis
+- API
+- Base de donnée
+### Critères d'acceptation
+- En survolant un commentaire avoir la possibilité de le supprimer.
+
+## US17: Suppression d'image Staff
 ### Description:
 En tant que staff, je souhaites pouvoir supprimer une image qui ne respecte pas les conditions d'utilisations
+### Valeur:
+Valeur: 3/5
+Complexité: 2/5
 
-## US??: Mode nuit (bonus)
+### Prérequis
+- API
+- Base de donnée
+### Critères d'acceptation
+- En survolant tout images avoir la possibilité de les supprimer.
+
+## US18: Chat en direct
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir participer a un chat défilant en direct
+### Valeur:
+Valeur: 2/5
+Complexité: 2/5
+
+### Prérequis
+- API
+- Base de donnée
+### Critères d'acceptation
+- Pouvoir envoyer un message 
+- Pouvoir lire un message
+
+## US19: Message priver
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir envoie des message priver a un autre utilisateur
+### Valeur:
+Valeur: 2/5
+Complexité: 2/5
+
+### Prérequis
+- API
+- Base de donnée
+### Critères d'acceptation
+- Je veux pouvoir envoyer des messages priver
+- Je veux pouvoir recevoir des messages priver
+
+## US20: Mode nuit (bonus)
 ### Description:
 En tant que visiteur, je souhaites pouvoir passer en mode nuit afin d'avoir une visite plus confortable
+### Valeur:
+Valeur: 1/5
+Complexité: 1/5
+
+### Prérequis
+- API
+- Base de donnée
+### Critères d'acceptation
+- Pouvoir passer en mode nuit (noir)
