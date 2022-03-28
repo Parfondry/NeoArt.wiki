@@ -33,7 +33,7 @@ En tant qu’utilisateur, je souhaite pouvoir sélectionner des dessins/peinture
 En tant qu’utilisateur connecté, j’aimerais pouvoir aimer un post afin de pouvoir donner du soutien aux postes que j’apprécie. 
 [Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#Raphael)
 
-
+<br><br>
 # User Story
 
 # Description des User Story
