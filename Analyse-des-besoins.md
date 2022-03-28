@@ -46,7 +46,7 @@ Nous avons prévu un rendez-vous avec le client toutes les deux semaines pour su
 
 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/Parfondry/NeoArt/wiki/Backlog)
 
 # Conception de l'UI
 
