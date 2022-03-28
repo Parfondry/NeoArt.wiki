@@ -52,6 +52,10 @@ En tant qu'utilisateur, je  souhaite pouvoir créer un compte sur base d'un form
 En tant qu'utilisateur possédant un compte, je souhaite pouvoir me connecter à celui-ci afin de pouvoir poster, liker, ... et me déconnecter afin d'arrêter la connexion avec le site.
 [Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US4)
 
+## US6.1: Intégration commentaire
+### Description:
+En tant qu'utilisateur connecter, je souhaites pouvoir ajouter des commentaires a une image afin de pouvoir exprimer mon avis a propos d'une image.
+
 ## US7.1: Barre de recherche
 ### Description:
 En tant que visiteur, je souhaites pouvoir rechercher des mots clé dans un barre de recherche afin de trouver des post relier a ma recherche
@@ -66,54 +70,48 @@ En tant qu'utilisateur connecté, je souhaites pouvoir ajouter ou retiré un tag
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un post que j'ai fait précédemment
 [Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US9)
 
-## US10: Intégration commentaire
-### Description:
-En tant qu'utilisateur connecter, je souhaites pouvoir ajouter des commentaires a une image afin de pouvoir exprimer mon avis a propos d'une image.
-
-## US11: Suppression d'un commentaire
+## US10: Suppression d'un commentaire
 ### Description:
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un commentaire que j'ai poster
 [Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US10)
 
-## US12: Suppression de compte
+## US11: Suppression de compte
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir supprimer mon compte personnel
 [Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US11)
 
-
-## US13: Signalement d'un post
+## US12: Signalement d'un post
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir signaler un post ne respectant pas les conditions d'utilisations
 
-
-## US14: Message priver
-### Description:
-En tant qu'utilisateur connecté, je souhaites pouvoir envoie des message priver a un autre utilisateur
-
-## US15: Image de profil
+## US13: Image de profil
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir changer ma photo de profil
 
-## US16: Information de profil
+## US14: Information de profil
 ### Description:
 En tant qu'utilisateur connecté, souhaites pouvoir changer les informations sur mon profil
 
-## US17: Bannissement
+## US15: Bannissement
 ### Description:
 En tant que staff, je souhaites pouvoir bannir les comptes ne respectant pas le conditions d'utilisations 
 
-## US18: Suppression d'un commentaire Staff
+## US16: Suppression d'un commentaire Staff
 ### Description:
 En tant que staff, je souhaites pouvoir supprimer un commentaire ne respectant pas les conditions d'utilisations
 
-## US19: Suppression d'image Staff
+## US17: Suppression d'image Staff
 ### Description:
 En tant que staff, je souhaites pouvoir supprimer une image qui ne respecte pas les conditions d'utilisations
 
-## US20: Chat en direct
+## US18: Chat en direct
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir participer a un chat défilant en direct
 
-## US21: Mode nuit (bonus)
+## US19: Message priver
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir envoie des message priver a un autre utilisateur
+
+## US20: Mode nuit (bonus)
 ### Description:
 En tant que visiteur, je souhaites pouvoir passer en mode nuit afin d'avoir une visite plus confortable
