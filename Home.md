@@ -73,9 +73,10 @@ Nous avons opté pour ce workflow car il permet à chacun développer de travail
 [Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
 
 ## Autres outils
-Gestionnaire de tâche : 
-Dev3 | Trello
+* Gestionnaire de tâche : 
+https://trello.com/b/sJd0qMhJ/dev3
 
 https://app.clockify.me/tracker
 
-
+* Lien vers Backlog : 
+https://github.com/Parfondry/NeoArt/wiki/Backlog
