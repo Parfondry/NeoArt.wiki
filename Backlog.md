@@ -50,6 +50,10 @@ En tant qu'utilisateur, je  souhaite pouvoir créer un compte sur base d'un form
 En tant qu'utilisateur possédant un compte, je souhaite pouvoir me connecter à celui-ci afin de pouvoir poster, liker, ... et me déconnecter afin d'arrêter la connexion avec le site.
 [Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US4)
 
+## US7.1: Barre de recherche
+### Description:
+En tant que visiteur, je souhaites pouvoir rechercher des mots clé dans un barre de recherche afin de trouver des post relier a ma recherche
+
 ## US8: Ajout/modification de tag
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir ajouter ou retiré un tag pour une image déjà poster ou non
@@ -60,67 +64,54 @@ En tant qu'utilisateur connecté, je souhaites pouvoir ajouter ou retiré un tag
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un post que j'ai fait précédemment
 [Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US9)
 
-## US10: Suppression d'un commentaire
+## US10: Intégration commentaire
+### Description:
+En tant qu'utilisateur connecter, je souhaites pouvoir ajouter des commentaires a une image afin de pouvoir exprimer mon avis a propos d'une image.
+
+## US11: Suppression d'un commentaire
 ### Description:
 En tant qu'utilisateur connecter, je souhaites pouvoir supprimer un commentaire que j'ai poster
 [Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US10)
 
-## US11: Suppression de compte
+## US12: Suppression de compte
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir supprimer mon compte personnel
 [Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US11)
 
-## US??: Intégration commentaire
-### Description:
-En tant qu'utilisateur connecter, je souhaites pouvoir ajouter des commentaires a une image afin de pouvoir exprimer mon avis a propos d'une image.
 
-## US??: Filtre par tag
-### Description:
-En tant que visiteur, je souhaites pouvoir rechercher des image par des tags afin de trouver des image plus facilement
-
-
-
-## US??: Barre de recherche
-### Description:
-En tant que visiteur, je souhaites pouvoir rechercher des mots clé dans un barre de recherche afin de trouver des post relier a ma recherche
-
-## US??: Signalement d'un post
+## US13: Signalement d'un post
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir signaler un post ne respectant pas les conditions d'utilisations
 
 
-
-
-
-
-## US??: Chat en direct
-### Description:
-En tant qu'utilisateur connecté, je souhaites pouvoir participer a un chat défilant en direct
-
-## US??: Message priver
+## US14: Message priver
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir envoie des message priver a un autre utilisateur
 
-## US??: Image de profil
+## US15: Image de profil
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir changer ma photo de profil
 
-## US??: Information de profil
+## US16: Information de profil
 ### Description:
 En tant qu'utilisateur connecté, souhaites pouvoir changer les informations sur mon profil
 
-## US??: Bannissement
+## US17: Bannissement
 ### Description:
 En tant que staff, je souhaites pouvoir bannir les comptes ne respectant pas le conditions d'utilisations 
 
-## US??: Suppression d'un commentaire Staff
+## US18: Suppression d'un commentaire Staff
 ### Description:
 En tant que staff, je souhaites pouvoir supprimer un commentaire ne respectant pas les conditions d'utilisations
 
-## US??: Suppression d'image Staff
+## US19: Suppression d'image Staff
 ### Description:
 En tant que staff, je souhaites pouvoir supprimer une image qui ne respecte pas les conditions d'utilisations
 
-## US??: Mode nuit (bonus)
+## US20: Chat en direct
+### Description:
+En tant qu'utilisateur connecté, je souhaites pouvoir participer a un chat défilant en direct
+
+## US21: Mode nuit (bonus)
 ### Description:
 En tant que visiteur, je souhaites pouvoir passer en mode nuit afin d'avoir une visite plus confortable
