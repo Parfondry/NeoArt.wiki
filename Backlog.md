@@ -83,44 +83,44 @@ En tant qu'utilisateur connecté, je souhaites pouvoir supprimer mon compte pers
 ## US12: Signalement d'un post
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir signaler un post ne respectant pas les conditions d'utilisations
-(https://github.com/Parfondry/NeoArt/wiki/Description-us#US12)
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US12)
 
 ## US13: Image de profil
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir changer ma photo de profil
-(https://github.com/Parfondry/NeoArt/wiki/Description-us#US13)
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US13)
 
 ## US14: Information de profil
 ### Description:
 En tant qu'utilisateur connecté, souhaites pouvoir changer les informations sur mon profil
-(https://github.com/Parfondry/NeoArt/wiki/Description-us#US14)
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US14)
 
 ## US15: Bannissement
 ### Description:
 En tant que staff, je souhaites pouvoir bannir les comptes ne respectant pas le conditions d'utilisations 
-(https://github.com/Parfondry/NeoArt/wiki/Description-us#US15)
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US15)
 
 ## US16: Suppression d'un commentaire Staff
 ### Description:
 En tant que staff, je souhaites pouvoir supprimer un commentaire ne respectant pas les conditions d'utilisations
-(https://github.com/Parfondry/NeoArt/wiki/Description-us#US16)
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US16)
 
 ## US17: Suppression d'image Staff
 ### Description:
 En tant que staff, je souhaites pouvoir supprimer une image qui ne respecte pas les conditions d'utilisations
-(https://github.com/Parfondry/NeoArt/wiki/Description-us#US17)
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US17)
 
 ## US18: Chat en direct
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir participer a un chat défilant en direct
-(https://github.com/Parfondry/NeoArt/wiki/Description-us#US18)
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US18)
 
 ## US19: Message priver
 ### Description:
 En tant qu'utilisateur connecté, je souhaites pouvoir envoie des message priver a un autre utilisateur
-(https://github.com/Parfondry/NeoArt/wiki/Description-us#US19)
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US19)
 
 ## US20: Mode nuit (bonus)
 ### Description:
 En tant que visiteur, je souhaites pouvoir passer en mode nuit afin d'avoir une visite plus confortable
-(https://github.com/Parfondry/NeoArt/wiki/Description-us#US20)
+[Lien US](https://github.com/Parfondry/NeoArt/wiki/Description-us#US20)
