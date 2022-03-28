@@ -1,4 +1,6 @@
 # Backlog
+
+Nous avons décidé que le numéro de chaque User Stories déterminerai sa priorité dans le projet.
 # User Stories
 
 # User Story Personnel
