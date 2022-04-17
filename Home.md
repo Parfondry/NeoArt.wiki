@@ -39,7 +39,13 @@ Les utilisateurs connectés peuvent quant à eux laisser une réaction sur une i
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+Nous organisons des réunions minimum une à deux fois par semaine pour voir ce que nous avons à faire chacun et pouvoir se répartir le travail pour avancer au mieux possible. Nous sommes tous disponible très souvent pour pouvoir nous aider en cas de problèmes et pour la plupart des tâches à réaliser, nous essayons de travailler ensemble. 
+
+Nous n'avons pas forcément de timing pour les réunions. Nous en organisons quand l'un d'entre nous en ressent le besoin en plus des réunions hebdomadaire et ces réunions durent le temps que nous avons besoin.
+
+En plus de ces réunions inter-groupe, nous organisons toutes les 2 semaines à peu près, une réunion avec notre client en fonction de ces disponibilités pour lui présenter les nouvelles fonctionnalités et qu'il nous donne un avis ou de nouvelles suggestions.  
+
+Concernant le moyen de communication que nous avons choisi, nous avons créé un serveur discord regroupant différents salons textuelles et vocal pour faciliter la communication au sein du groupe. 
 
 
 # Outils utilisés
