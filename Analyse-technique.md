@@ -137,7 +137,7 @@ Nous avons aussi pensé à PostgreSQL qui est reconnu pour être meilleur que sq
 
 2. Diagrammes
 
-![](https://i.goopics.net/440isz.png)
+![](https://i.goopics.net/l4r4um.png)
 <br>
 
 
