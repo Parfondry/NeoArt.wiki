@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
 Nathan Grégoire | NathanGregoar | [Lien US](https://github.com/Parfondry/Dev-Web-2022/wiki/Backlog#Nathan) | [Lien US] 
-Raphael Marto | RaphaelMarto | [Lien US](https://github.com/Parfondry/Dev-Web-2022/wiki/Backlog#Raphael) | [Lien US] 
+Raphael Marto | RaphaelMarto | [Lien US](https://github.com/Parfondry/Dev-Web-2022/wiki/Backlog#Raphael) | [Lien US](https://github.com/Parfondry/Dev-Web-2022/wiki/Backlog#Mickael)
 Louis Lombaert | louislombaert | [Lien US](https://github.com/Parfondry/Dev-Web-2022/wiki/Backlog#Louis) | [Lien US] 
 Mickael Parfondry | Parfondry | [Lien US](https://github.com/Parfondry/Dev-Web-2022/wiki/Backlog#Mickael) | [Lien US] 
 
