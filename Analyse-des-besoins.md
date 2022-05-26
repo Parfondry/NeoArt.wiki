@@ -56,8 +56,6 @@ Nous avons prévu un rendez-vous avec le client toutes les deux semaines pour su
 
 1. Présentation des principes de conception UI/UX 
 
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
-
 Concernant la page d'accueil de notre site, nous avons décidé de la diviser en plusieurs sections distincte.
 
 Premièrement, la barre de navigation que nous avons placé tout en haut du site car c'est l'élément qui permet de changer de page sur notre site. Dans cette barre de navigation, nous retrouvons le logo tout à gauche permettant, au clic, de revenir sur la page d'accueil, des icones placé au centre de celle-ci permettant de naviguer entre les différentes pages avec juste en dessous, une barre de recherche permettant de trier les images par thème ou utilisateurs et tout à droite, nous pouvons retrouver les boutons permettant de s'inscrire ou de se connecter ainsi qu'une image donnant accès au profil de l'utilisateur.
@@ -69,5 +67,7 @@ Une troisième section se trouvant sur la droite du site permet de retrouver les
 2. Design 
 
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
-
+Concernant le design du site, le client nous a fait confiance et a été globalement content du résultat lors des différentes réunions. Le client a souhaiter modifier légèrement certains éléments du projet (l'affichage des formulaires sur les pages, la position du pied de page ainsi que l'emplacement du formulaire d'ajout d'image).
+Ces changements ont été pris en compte et nous avons eu l'occasion de lui représenter la version du site modifié lors de la réunion suivante.
+Nous avions réaliser des maquettes de nos différentes pages que nous lui avions présenté pour que nous puissions partir sur de bonne bases.
 
