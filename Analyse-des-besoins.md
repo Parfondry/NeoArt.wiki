@@ -46,7 +46,7 @@ Nous avons prévu un rendez-vous avec le client toutes les deux semaines pour su
 |--------------|-----------------------|--------------------|
 |12 Mars 2022  |Premier contacte + présentation des idées et demandes du groupe et du client   |Client ok avec les propositions                       |
 |17 Avril 2022 |Présentation avancement du site et fonctionnalités (Problème avec le backend)  |Content de la démo + Demande de changer présentation  |
-|26 Mai 2022   |Présentation fonctionnalités implémentée + liaison avec la DB                  |                                                      |
+|26 Mai 2022   |Présentation fonctionnalités implémentée + liaison avec la DB               |Globalement satisfait, souhaiterait un visuel plus "sexy" + identité couleur + réalisation d'un logo|
 
 
 
