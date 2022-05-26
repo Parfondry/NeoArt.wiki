@@ -50,4 +50,7 @@ Pour ce qui est des test profil toujours avec l'aide de jest j'ai tanté de cons
 (malheureusement aucun des tests ici ne fonctionne mais la compréhension est la)
 [Lien vers le code de test produit par l'étudiant](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/test)
 
+## Nathan
 
+j'ai réalisé mes tests sur le formulaire de la page upload_image. Ils permettent de tester la fonction qui vérifie si l'ensemble des champs sont correctement compléter lors de la publication d'une image par un utilisateur. Si ces champs sont correctement compléter, pas de problèmes mais lorsqu'un champ est erroné, l'utilisateur est averti par une alerte et le test correspondant ne passe pas.
+[Lien vers le code de test produit par l'étudiant](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/upload_image.test.js)
