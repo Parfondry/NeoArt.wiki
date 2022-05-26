@@ -22,11 +22,13 @@
 
 [Description de l'US implémentée](https://github.com/Parfondry/NeoArt/wiki/Description-us#Nathan)
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
-
 ## Bilan Nathan
 
 [Description de l'US implémentée](https://github.com/Parfondry/NeoArt/wiki/Description-us#Louis)
+
+### Bilan de la réalisation de l'US
+
+La us que j'ai réalisée était l'intégration d'une description sous chaque image. Celle ci a donc été faite après que l'affichage des images ai été réalisé et, à partir de là, n'a pas été très compliqué à réaliser. En effet, ils suffisait de prendre le champ description de l'image et de l'afficher.
 
 ## Bilan Raphael
 
