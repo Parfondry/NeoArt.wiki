@@ -23,7 +23,6 @@ La consultation de pages sur nos sites web est un moment ou les informations éc
 * Injection SQL : Fait d'injecter des instructions SQL dans le code de la base de données pour pouvoir soit falsifier des identités ou soit divulguer des informations confidentiel de la base de données. 
 
 
-Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
 
