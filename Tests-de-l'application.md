@@ -27,9 +27,9 @@
 
 # Tests individuels
 
-## Etudiant 1
+## Louis
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
+J'ai effectuer mes test sur la fonctionnalité inscription. Ceux-ci consistent à tester la fonction qui vérifie si l'utilisateur reçoit bien une erreur si il ne remplis pas le formulaire d'inscription correctement (par exemple si il ne remplit pas tous les champs, ou si  il entre une adresse mail non valide). De même, on vérifie si, dans le cas où l'utilisateur entre des données valident, celles-ci s'envoient bien en db.
+[Lien vers le code de test produit par l'étudiant](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/inscription.test.js)]
 [Tableau de valeurs input/output utilisés pour chaque test]
 
