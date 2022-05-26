@@ -60,6 +60,21 @@ Classez ces menaces en fonction du risque.]
        substituer ou masquer ces caractères que vous utilisez sans le savoir. Vous pouvez également vous défendre contre ces attaques XSS aussi en 
        utilisant des pare-feu.  
 
+* Communication client-serveur : 
+
+     * Pour les données échangées entre le navigateur de l’internaute et les sites web, nous utiliserons un certificat SSL/TLS .
+
+
+* Pour contrer le CyberSquattage : 
+     * Les recherches d'antériorité se font au minimum pour les marques enregistrées sur votre zone géographique. Pensez également à regarder ce qui se 
+       fait à l’international afin de ne pas être lésé lors d’un projet de développement à l’international. Dans le domaine du dépôt des marques, c’est 
+       au premier arrivé qui sera le premier servi ! Pensez surtout à procéder à vos recherches tant sur le nom, son orthographe, mais aussi aux visuels 
+       qui sont attachés à votre identité.
+
+     * La réservation de nom de domaine et la protection de votre marque par son dépôt auprès de l’administration compétente sont des procédures 
+       courantes. Cependant, dans la rédaction des contrats qui vous lient à des partenaires sur l’usage de votre marque, ou encore pour vous assurer que 
+       vous avez évalué tous les périmètres à risques pour votre image, le conseil d’un avocat spécialisé est indispensable.
+
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
 ## Suivi de la sécurisation
