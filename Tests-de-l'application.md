@@ -63,4 +63,4 @@ j'ai réalisé mes tests sur le formulaire de la page upload_image. Ils permette
 
 J'ai réalisé mes tests sur le formulaire de la page post_comment. Ils permettent de tester la fonction du textarea, la longeur minimale d'un commentaire, la longuer maximale si la zone de commentaires est bien remplie.
 D'autres test sont à prévoir pour vérifier ce que rentre l'utilisateur mais par manque de temps cela n'a pas été implémenté.
-[Lien vers le code de test produit par l'étudiant]https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/post_comment.test.js
+[Lien vers le code de test produit par l'étudiant] (https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/post_comment.test.js)
