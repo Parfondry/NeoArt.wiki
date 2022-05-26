@@ -35,3 +35,9 @@
 ## Bilan Mickael
 
 [Description de l'US implémentée](https://github.com/Parfondry/NeoArt/wiki/Description-us#Raphael)
+
+### Bilan de la réalisation de l'US 
+
+La Us que je devais réaliser concernait les réactions à une image posté sur notre site.(Commentaires et likes)
+Au début, je n'avais absolument aucune idée de comment faire; il m'as donc fallu pas mal de temps pour sovoir dans quels directions allés. 
+Après j 'ai essayé d'integrer les commentaires dans le code en suivant differents tutorial mais j'avais toujours une erreurs lié aux hook calls. Je n'arrivais pas trouver la solution cela m'as un peu decouragé et j'ai mis de coté l'US, jusqu'au blocus de fin de session. Grace à l'assistance des autres membres du groupe, on a fini par terminer l'Us du moins la partie commentaires. Les likes ont été implementer en frontend mais ne sont pas encore lier au backend.
