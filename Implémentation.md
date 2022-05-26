@@ -22,6 +22,13 @@
 
 [Description de l'US implémentée](https://github.com/Parfondry/NeoArt/wiki/Description-us#Nathan)
 
+### Bilan de la réalisation de l'US 
+
+La US que j'ai du réaliser concernait l'affichage des images sur le site.
+Au début, je n'avais pas réellement d'idée de comment afficher les différentes images l'une à la suite des autres mais après plusieurs recherches, j'ai trouvé la possibilité de le faire grâce au "map".
+La requête pour récupérer les informations dont l'image depuis la base de donnée a été assez simple à ajouter car nous en avions déjà eu besoin pour récupérer d'autres informations lors de la partie connexion.
+Avec l'aide du reste du groupe, nous avons pu terminer la réalisation de cette user storie à temps.
+
 ## Bilan Nathan
 
 [Description de l'US implémentée](https://github.com/Parfondry/NeoArt/wiki/Description-us#Louis)
