@@ -1,7 +1,9 @@
 # Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Nous avons décidé de prendre un hébergeur web pour nous permettre de déployer notre projet. Après plusieurs recherches, nous nous sommes décidé à partir sur webstrator qui nous permet de travailler directement avec Node.JS, PHP, ...
+Nous l'avons également choisi car son coût par mois est relativement faible (+- 2€ par mois pour un hébergeur web).
+Malheureusement, après de nombreux essayes, nous ne sommes pas parvenu à déployer notre site à temps mais nous espérons pouvoir le faire par la suite.
 
 # Technique de déploiement
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+Suit au problème de déploiement que nous avons rencontré, nous n'avons malheureusement pas encore de méthodologie de déploiement. Nous voudrions pouvoir le déployer par la suite et mettre en place un système de mises à jours automatiques lors de changements sur notre site. 
