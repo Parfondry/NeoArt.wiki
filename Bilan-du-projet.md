@@ -29,15 +29,15 @@ Nous avons utiliser l'outil Trello, cela nous a permit de nous répartir les tac
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Louis      | Etudiant 2 | ...| 
+| Type de tâche | Louis      | Nathan     | ...| 
 |---------------|------------|------------|----|
-| Apprentissage |      35h   | 35 h       |    |
-| Rédaction US  |      5h    | 10 h       |    |
-| Implem US     |      50h   | 20 h       |    |
-| Tâche techn.  |      10h   | 30 h       |    |
-| Wiki          |      10h   | 5h         |    |
+| Apprentissage |      35h   | 5 h        |    |
+| Rédaction US  |      5h    | 2 h        |    |
+| Implem US     |      50h   | 32h        |    |
+| Tâche techn.  |      10h   | 2h40       |    |
+| Wiki          |      10h   | 12h        |    |
 | ...           |      ...   | ...        |    |
-| **Total**     |   **10h**  |**130h**    |    |
+| **Total**     |   **110h** |**130h**    |    |
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
