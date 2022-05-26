@@ -45,9 +45,9 @@ pseudo       |       mdp     |     mail     |  Birth     |  output |
 
 ## Raphaël
 
-J'ai fait des test sur affichage des Image et sur la récupération de donnée. Pour l'affichage de produit j'ai mock la base de donnée avec jest et remplacer le retour du axios get par mon mock (il est égalment possible de mock tout la fonction en enlevent le axios et de juste donnée une promise en retour) une fois cela fait je récupère mes donnée et vérifie qu'elle sont bonne.<br>
-Pour ce qui est des test profil toujours avec l'aide de jest j'ai tanté de construit un container avec mon code de retour dedans (mon html + js ) ici contrairement avant je crée un constante qui contien le fake retour d'api attendus je le donne a jest et je recupere mes element html pour voir si le js en bien inscit dedans.<br>
-(malheurement aucun de test ici ne fonctionne mais la compréhension est la)
+J'ai fait des test sur affichage des Image et sur la récupération de donnée. Pour l'affichage de produit j'ai mock la base de donnée avec jest et remplacer le retour du axios get par mon mock (il est également possible de mock tout la fonction en enlèvent le axios et de juste donnée une promise en retour) une fois cela fait je récupère mes donnée et vérifie qu'elle sont bonne.<br>
+Pour ce qui est des test profil toujours avec l'aide de jest j'ai tanté de construit un container avec mon code de retour dedans (mon html + js ) ici contrairement avant je crée un constante qui contiens le fake retour d'api attendus je le donne a jest et je récupère mes élément html pour voir si le js en bien inscrit dedans.<br>
+(malheureusement aucun des tests ici ne fonctionne mais la compréhension est la)
 [Lien vers le code de test produit par l'étudiant](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/test)
 
 
