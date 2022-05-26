@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet NeoArt
+# Dev Web - Groupe [D02] - Projet NeoArt
 
 ## Membres du groupe
 
