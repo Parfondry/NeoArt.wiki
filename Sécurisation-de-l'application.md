@@ -75,6 +75,22 @@ Classez ces menaces en fonction du risque.]
        courantes. Cependant, dans la rédaction des contrats qui vous lient à des partenaires sur l’usage de votre marque, ou encore pour vous assurer que 
        vous avez évalué tous les périmètres à risques pour votre image, le conseil d’un avocat spécialisé est indispensable.
 
+### DB
+
+* Pour contrer les injection SQL (stratégie préventives) : 
+
+     * Utilisation d’instructions préparées, de requêtes paramétrées ou de procédures stockées visant à s’assurer que les éléments SQL des champs de 
+      saisie utilisateur ne soient jamais traités comme des requêtes réelles.
+
+     * Inscription en liste blanche de la validation des saisies afin d’éviter que des données indésirables ne soient envoyées à votre base de données.
+
+     * Affichage de messages d’erreur uniquement génériques pour les utilisateurs. En effet, les pirates peuvent obtenir de nombreuses informations à 
+       partir de messages d’erreur spécifiques liés à des requêtes ayant échoué.
+
+     * Restriction des privilèges d’administrateur de base de données, en particulier pour les comptes des applications.
+
+     * Stockage sécurisé des données sensibles (par exemple avec hachage des mots de passe) afin de limiter l’impact en cas de fuite de données.
+
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
 ## Suivi de la sécurisation
