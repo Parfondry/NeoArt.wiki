@@ -76,11 +76,7 @@ La consultation de pages sur nos sites web est un moment ou les informations éc
 
 ## Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
-
-# Validation de la sécurité
-
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+Il faut vérifier que des fichier ne ce sont pas ajout ou été modifier. Vérifier que aucune comportement étrange n'as été mis dans les logs et que la base de donné est toujours saine.
 
 # Cadre légal
 
@@ -90,8 +86,9 @@ La consultation de pages sur nos sites web est un moment ou les informations éc
 
 ## Mise en oeuvre de ces contraintes
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+Contrainte : La récupération des donnée utilisateur <br><br>
+Aucun mesure n'as été prise pour l'instant mais il faudrait mettre en place des cookies qui demande l'autorisation de l'utilisateur ainsi que des condition d'utilisation spécifiant bien l'utilisation que nous allons faire des ces donnée.
 
 # Bilan
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+Notre Sécurisation est minimal et a besoin d'être réviser et au niveau du cadre légal nous n'avons pas pris le temps de mettre des mesures en place.
