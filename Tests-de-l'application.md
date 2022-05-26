@@ -30,6 +30,18 @@
 ## Louis
 
 J'ai effectuer mes test sur la fonctionnalité inscription. Ceux-ci consistent à tester la fonction qui vérifie si l'utilisateur reçoit bien une erreur si il ne remplis pas le formulaire d'inscription correctement (par exemple si il ne remplit pas tous les champs, ou si  il entre une adresse mail non valide). De même, on vérifie si, dans le cas où l'utilisateur entre des données valident, celles-ci s'envoient bien en db.
-[Lien vers le code de test produit par l'étudiant](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/inscription.test.js)]
-[Tableau de valeurs input/output utilisés pour chaque test]
+[Lien vers le code de test produit par l'étudiant](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/inscription.test.js)
+pseudo       |       mdp     |     mail     |  Birth     |  output |
+------------ | ------------- | ------------ | -----------| ------- |
+| Louis      |    password   |Louis@test.be | 11/03/2001 |   true  |
+| Louis      |               |Louis@test.be | 11/03/2001 |   false |
+|            |    password   |Louis@test.be | 11/03/2001 |   false |
+| ui         |    password   |Louis@test.be | 11/03/2001 |   false |
+| Louis      |    pa         |Louis@test.be | 11/03/2001 |   false |
+| Louis      |    password   |     @test.be | 11/03/2001 |   false |
+| Louis      |    password   |Louis@te.beiee| 11/03/2001 |   false |
+| Louis      |    password   |     @        | 11/03/2001 |   false |
+| Louis      |    password   |     Louis    | 11/03/2001 |   false |
+
+
 
