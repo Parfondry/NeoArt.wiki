@@ -32,8 +32,8 @@ Les utilisateurs connectés peuvent quant à eux laisser une réaction sur une i
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://trello.com/b/sJd0qMhJ/dev3)
+* [Gestionnaire de temps](https://app.clockify.me/tracker)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 
@@ -49,10 +49,6 @@ Concernant le moyen de communication que nous avons choisi, nous avons créé un
 
 
 # Outils utilisés
-
-## Git 
-
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
 
 ## Workflow : 
 
@@ -77,12 +73,11 @@ Nous avons opté pour ce workflow car il permet à chacun développer de travail
 ## Gestionnaire de tâches
 
 [Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+Nous avons décris sur trello toutes les Users Stories que nous souhaitions implémenter pour notre projet. Ensuite nous nous les sommes répartis en commençant par les fonctionnalités les plus importantes.
+Au fur et à mesure de l'avancement du projet, nous avons décidé de nous concentrer sur certaines User Storie et d'en mettre d'autres de côté car nous les avons juger moins importantes ou utiles que ce que nous avions pensé au début de la réalisation du projet.
+Actuellement, nous avons pu implémenter les Users Stories les plus importantes pour que notre projet soit utilisable et fonctionnel.
 
 ## Autres outils
-* Gestionnaire de tâche : 
-https://trello.com/b/sJd0qMhJ/dev3
-
-https://app.clockify.me/tracker
 
 * Lien vers Backlog : 
 https://github.com/Parfondry/NeoArt/wiki/Backlog
