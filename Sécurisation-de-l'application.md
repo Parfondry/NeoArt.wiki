@@ -82,10 +82,6 @@ Il faut vérifier que des fichier ne ce sont pas ajout ou été modifier. Vérif
 
 ## Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
-
-## Mise en oeuvre de ces contraintes
-
 Contrainte : La récupération des donnée utilisateur <br><br>
 Aucun mesure n'as été prise pour l'instant mais il faudrait mettre en place des cookies qui demande l'autorisation de l'utilisateur ainsi que des condition d'utilisation spécifiant bien l'utilisation que nous allons faire des ces donnée.
 
