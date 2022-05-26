@@ -28,11 +28,23 @@ Au niveau de python, nous avons vu que flask et django existe, les performances 
 2. Organisation du code
 
 ```
-* Backend
+>  Backend
    * middleware
+       * authenticateToken.js
    * node_modules
    * routes
+       * Comment.js
+       * Description.js
+       * Image.js
+       * Reaction.js
+       * User.js
    * services
+       * Comment.js
+       * description.js
+       * Image.js
+       * Reaction.js
+       * User.js
+       * db.js
    * .env
    * config.js
    * helper.js
