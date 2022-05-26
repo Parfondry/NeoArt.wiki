@@ -1,20 +1,31 @@
 # Qualité du code
 
-[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+## Extension utilisé
+
+* ESLint
+
+## Convention de codage
+
+Variables & fonction : Les variables sont écrite en camelCase et les fonction aussi sauf les fonction qui sont des composants qui on alors une majuscule pour première lettre.<br> <br>
+
+Indentation du code : une tabulation pour indenter et un retour à la ligne après chaque fonction  <br> <br>
+
 
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
 
-[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+La première fonctionnalité disponible étais le connexion au site puis vient la recherche sur la barre de recherche , puis l'ajout d'image , puis l'affichage des images, les réactions sont ensuit arriver nous avions à ce moment la notre mvp puis d'autre fonctionnalité sont encore arriver tels que l'affichage et la modification des information de l'utilisateur , etc
 
 ## Historique de conception
 
-[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
+La base de donné a été modifier en cours de projet car elle ne convenait plus tout à fait a nos besoin.
+En ce qui concerne les fonctionnalités quelques une on été abandonné par manque de temps (Par exemple : un chat privé , modification des tags, ...)
+La fonctionnalité du like n'as pas été totalement complété. (seulement en frontend)
 
 ## Bugs résiduels / dette technique
 
-[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+Ce n'est pas vraiment un bug mais l'affichage ne s'actualise pas lors de la recherche dans la barre de recherche et lors de la modification de donnée utilisateur nous devant refresh manuellement. Même problème pour l'ajout d'une Image , commentaire.
 
 # Bilan des implémentations individuelles d'US
 
