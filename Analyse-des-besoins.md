@@ -66,7 +66,6 @@ Une troisième section se trouvant sur la droite du site permet de retrouver les
 
 2. Design 
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 Concernant le design du site, le client nous a fait confiance et a été globalement content du résultat lors des différentes réunions. Le client a souhaiter modifier légèrement certains éléments du projet (l'affichage des formulaires sur les pages, la position du pied de page ainsi que l'emplacement du formulaire d'ajout d'image).
 Ces changements ont été pris en compte et nous avons eu l'occasion de lui représenter la version du site modifié lors de la réunion suivante.
 Nous avions réaliser des maquettes de nos différentes pages que nous lui avions présenté pour que nous puissions partir sur de bonne bases.
