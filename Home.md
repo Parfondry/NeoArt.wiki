@@ -72,7 +72,6 @@ Nous avons opté pour ce workflow car il permet à chacun développer de travail
 
 ## Gestionnaire de tâches
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
 Nous avons décris sur trello toutes les Users Stories que nous souhaitions implémenter pour notre projet. Ensuite nous nous les sommes répartis en commençant par les fonctionnalités les plus importantes.
 Au fur et à mesure de l'avancement du projet, nous avons décidé de nous concentrer sur certaines User Storie et d'en mettre d'autres de côté car nous les avons juger moins importantes ou utiles que ce que nous avions pensé au début de la réalisation du projet.
 Actuellement, nous avons pu implémenter les Users Stories les plus importantes pour que notre projet soit utilisable et fonctionnel.
