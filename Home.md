@@ -26,7 +26,7 @@ Les utilisateurs connectés peuvent quant à eux laisser une réaction sur une i
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://neoart.wstr.fr/)
 
 
 
