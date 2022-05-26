@@ -19,7 +19,11 @@ Le besoin de notre client est de pouvoir partager les photos d'oeuvres autrement
 
 4. Objectif / valeur ajoutée du projet pour le client
 
+Le client souhaite pouvoir discuter avec les autres utilisateurs du site pour pouvoir échanger sur les différentes techniques de travailles. Nous avons donc réalisé une section commentaires sous chacune des images postée pour permettre aux utilisateurs d'échanger plus facilement en passant directement par le site NeoArt.
+
 5. Contraintes
+
+Nous n'avons pas spécialement rencontré de contraintes durant la réalisation de ce projet. Nous avons réussi à nous adapter au différentes demandes du client et à ces idées.
 
 # Types d'utilisateurs
 
