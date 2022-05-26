@@ -27,7 +27,19 @@ Au niveau de python, nous avons vu que flask et django existe, les performances 
 
 2. Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+```
+* Backend
+   * middleware
+   * node_modules
+   * routes
+   * services
+   * .env
+   * config.js
+   * helper.js
+   * index.js
+   * package-lock.json
+   * package.json
+```
 
 ![](https://i.goopics.net/6b8u0g.jpg)
 
