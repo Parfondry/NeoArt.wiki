@@ -41,6 +41,12 @@ La us que j'ai réalisée était l'intégration d'une description sous chaque im
 
 [Description de l'US implémentée](https://github.com/Parfondry/NeoArt/wiki/Description-us#Mickael)
 
+L'US que j'ai du réalisée étais les filtre ou tags et j'ai réaliser par la même occasion la barre de recherche car les 2 sont liée.<br>
+La conception de la barre de recherche et la récupération des donnée n'ont pas été spécialement difficile. C'est une fois les mots/filtre en mains
+que cela a été un peu plus compliquer car il fallait récupérer les images concerné puis afficher seulement celle-ci.<br>
+finalement je suis arriver a ce que cela fonction a 90% car malheureusement l'affiche ne se refresh pas tout seul.<br>
+Il faut passer d'un page a l'autre pour refresh le composant, j'ai bien tenter de forcer le refresh mais cela refreshais toute la page ce qui effaçais donc la recherche entrée auparavant.<br>
+
 ## Bilan Mickael
 
 [Description de l'US implémentée](https://github.com/Parfondry/NeoArt/wiki/Description-us#Raphael)
@@ -48,5 +54,5 @@ La us que j'ai réalisée était l'intégration d'une description sous chaque im
 ### Bilan de la réalisation de l'US 
 
 La Us que je devais réaliser concernait les réactions à une image posté sur notre site.(Commentaires et likes)
-Au début, je n'avais absolument aucune idée de comment faire; il m'as donc fallu pas mal de temps pour sovoir dans quels directions allés. 
+Au début, je n'avais absolument aucune idée de comment faire; il m'as donc fallu pas mal de temps pour savoir dans quels directions allés. 
 Après j 'ai essayé d'integrer les commentaires dans le code en suivant differents tutorial mais j'avais toujours une erreurs lié aux hook calls. Je n'arrivais pas trouver la solution cela m'as un peu decouragé et j'ai mis de coté l'US, jusqu'au blocus de fin de session. Grace à l'assistance des autres membres du groupe, on a fini par terminer l'Us du moins la partie commentaires. Les likes ont été implementer en frontend mais ne sont pas encore lier au backend.
