@@ -12,7 +12,7 @@ Jest permet d'effectuer plusieus types de tests comme les tests unitaires, les t
 - Le lien vers le code des tests en question : 
   - [Tests réalisé par Louis](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/inscription.test.js)
   - [Tests réalisé par Nathan](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/upload_image.test.js)
-  - [Tests réalisé par Mickael](e)
+  - [Tests réalisé par Mickael](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/post_comment.test.js)
 ]
 
 ## Tests d'intégration : Bilan 
@@ -58,3 +58,9 @@ Pour ce qui est des test profil toujours avec l'aide de jest j'ai tanté de cons
 
 j'ai réalisé mes tests sur le formulaire de la page upload_image. Ils permettent de tester la fonction qui vérifie si l'ensemble des champs sont correctement compléter lors de la publication d'une image par un utilisateur. Si ces champs sont correctement compléter, pas de problèmes mais lorsqu'un champ est erroné, l'utilisateur est averti par une alerte et le test correspondant ne passe pas.
 [Lien vers le code de test produit par l'étudiant](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/upload_image.test.js)
+
+## Mickael 
+
+J'ai réalisé mes tests sur le formulaire de la page post_comment. Ils permettent de tester la fonction du textarea, la longeur minimale d'un commentaire, la longuer maximale si la zone de commentaires est bien remplie.
+D'autres test sont à prévoir pour vérifier ce que rentre l'utilisateur mais par manque de temps cela n'a pas été implémenté.
+[Lien vers le code de test produit par l'étudiant]https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/post_comment.test.js
