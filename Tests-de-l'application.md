@@ -1,29 +1,33 @@
 # Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+Nous avons utilisé Jest, c'est un Framework javascript permettant d'effectuer des tests. Il est assez simple d'utilisation et très régulièrement utilisé pour tester des projets en React, Node.JS comme nous l'avons fait.
+Jest permet d'effectuer plusieus types de tests comme les tests unitaires, les tests d'intégrations, les tests end-to-end, ...
 
 ## Tests unitaires : Bilan
 
-[A indiquer : 
-- le nombre de test, 
-- la méthodologie pour le choix des valeurs d'input, 
+- le nombre de test : 25
+- la méthodologie pour le choix des valeurs d'input : Nous avons essayé de tester le plus de paramètres possibles pour chacune des fonctions.
 - les tableaux input/output utilisés pour construire les tests 
 - si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
+- Le lien vers le code des tests en question : 
+  - [Tests réalisé par Louis](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/inscription.test.js)
+  - [Tests réalisé par Nathan](https://github.com/Parfondry/NeoArt/blob/dev/Frontend/src/assets/Composants/upload_image.test.js)
+  - [Tests réalisé par Mickael](e)
 ]
 
 ## Tests d'intégration : Bilan 
 
-[Idem]
-
+- le nombre de test : 7
+- [Tests réalisé par Raphael](https://github.com/Parfondry/NeoArt/tree/dev/Frontend/test)
 
 ## Tests end-to-end : Bilan 
 
-[Idem] 
+- le nombre de test : 0
+- Nous n'avons malheureusement pas eu le temps de réaliser des tests end-to-end.
 
 ## Bilan général des tests
 
-[Analyse de la qualité de la validation du projet]
+Tous les tests unitaires ont été écrits et sont fonctionnel. Les tests d'intégrations qui ont été écrit ne sont malheureusement pas fonctionnel du à une erreur inconnue actuellement. 
 
 # Tests individuels
 
