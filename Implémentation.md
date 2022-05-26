@@ -18,12 +18,20 @@
 
 # Bilan des implémentations individuelles d'US
 
-## Bilan [nom étud. 1]
+## Bilan Louis
 
-[Lien vers la description de l'US implémentée]
+[Description de l'US implémentée](https://github.com/Parfondry/NeoArt/wiki/Description-us#Nathan)
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
-## Bilan [nom étud. 2]
+## Bilan Nathan
 
-... 
+[Description de l'US implémentée](https://github.com/Parfondry/NeoArt/wiki/Description-us#Louis)
+
+## Bilan Raphael
+
+[Description de l'US implémentée](https://github.com/Parfondry/NeoArt/wiki/Description-us#Mickael)
+
+## Bilan Mickael
+
+[Description de l'US implémentée](https://github.com/Parfondry/NeoArt/wiki/Description-us#Raphael)
