@@ -249,7 +249,67 @@ Nous avons aussi pensé à PostgreSQL qui est reconnu pour être meilleur que sq
 
 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+```
+>  Frontend
+   * node_modules
+   * public
+       * favicon.ico
+       * index.html
+       * logo192.png
+       * logo512.png
+       * manifest.json
+       * robots.txt
+   * src
+       * assets
+           * CSS
+               * App.css
+               * Contenu.css
+               * Navbar.css
+               * footer.css
+               * index.css
+           * Composants
+               * AffichageRecherche.js
+               * Navbar.js
+               * affichage_image.js
+               * connexion.js
+               * connexion.test.js
+               * contenuMention.js
+               * contenueContact.js
+               * del_compte.js
+               * footer.js
+               * getComment.js
+               * getProfil.js
+               * inscription.js
+               * inscription.test.js
+               * likes.js
+               * post_comment.js
+               * upload_image.js
+           * Pages
+               * Connexion.js
+               * Contact.js
+               * Home.js
+               * Inscription.js
+               * Mention_legal.js
+               * PostImage.js
+               * Profil.js
+               * Supr_compte.js
+           * images
+               * default.png
+               * image.png
+               * logo.png
+               * loupe.png
+           * services
+               * auth-header.js
+       * App.js
+       * App.test.js
+       * index.js
+       * logo.svg
+       * reportWebVitals.js
+       * setupTests.js
+   * .gitignore
+   * package-lock.json
+   * package.json
+```
 
 4. Apparence
 
