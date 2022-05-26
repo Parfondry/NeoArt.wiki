@@ -37,7 +37,7 @@ Nous avons utiliser l'outil Trello, cela nous a permit de nous répartir les tac
 | Tâche techn.  |      10h   | 2h40       |    |
 | Wiki          |      10h   | 12h        |    |
 | ...           |      ...   | ...        |    |
-| **Total**     |   **110h** |**130h**    |    |
+| **Total**     |   **110h** |**54h**    |    |
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
