@@ -28,6 +28,10 @@ Une attaque DDoS consiste à envoyer de multiples requêtes à la ressource Web 
 * La communication entre le client et serveur :
 La consultation de pages sur nos sites web est un moment ou les informations échangée peuvent être espionnées (confidentialité) ou modifiées (intégrité).
 
+* CyberSquattage : Le cybersquattage consiste à enregistrer, vendre ou utiliser un nom de domaine dans le but de profiter de la bonne volonté de la marque de quelqu'un d'autre. Il fait généralement référence à la pratique consistant à acheter des noms de domaine qui utilisent les noms d' entreprises existantes dans le but de vendre les noms dans un but lucratif à ces entreprises.
+
+
+
 ### DB
 
 * DDos est une catégorie d'attaque générale (Une attaque DDoS vise à rendre un serveur, un service ou une infrastructure indisponible. L'attaque peut prendre différentes formes : une saturation de la bande passante du serveur pour le rendre injoignable, un épuisement des ressources système de la machine, l'empêchant ainsi de répondre au trafic légitime.)  Par exemple, le déni de service peut être obtenu en profitant de la vulnérabilité d'une plate-forme de bases de données pour faire tomber un serveur. D'autres techniques communes de déni de service incluent la corruption de données, l'engorgement du réseau, et la surcharge en ressources du serveur (mémoire, unité centrale, etc.). La surcharge des ressources es très commune dans les environnements de bases de données
@@ -38,6 +42,23 @@ La consultation de pages sur nos sites web est un moment ou les informations éc
 Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
+
+### Serveur Web
+
+* Pour contrer et limiter l'impact d'une attaque Ddos de notre serveur web, cela se passe dans la configuration de notre infrastructures réseaux(pour une entreprise) les mesures effectue donc de la structure réseaux. (Ajout de pare-feu, restriction des connexion, mise en place serveur tampon, etc).
+
+* Pour contrer le Cross-site scripting : 
+
+     * Pour protéger vos applications Web d’attaques XSS, il vous faut considérer que tous les éléments Internet ne sont pas sécurisés. Il faut les 
+       vérifier avant que le serveur Web ne puisse les recevoir. La méthode la plus sûre est de l’insérer sur une liste blanche (comme dans le module de 
+       navigateur NoScript). Le fait de scanner les ressources arrivant sur votre site Internet et d’autoriser l’accès seulement aux contenus fiables 
+       constitue un excellent moyen de protection contre le type de faille de sécurité cross-site scripting.
+
+     * En plus de ces données entrantes, il faut penser à sécuriser les données sortantes. Il est pour cela nécessaire de remplacer les caractères 
+       spéciaux HTML qui posent problème par leurs référents. Ainsi, ces éléments sont interprétés comme normaux et les scripts malveillants ne peuvent 
+       démarrer.  La plupart des langages de programmation et de script tels que Perl, JavaScript ou PFP disposent de fonctions déjà prédéfinies pour 
+       substituer ou masquer ces caractères que vous utilisez sans le savoir. Vous pouvez également vous défendre contre ces attaques XSS aussi en 
+       utilisant des pare-feu.  
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
