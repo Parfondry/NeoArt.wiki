@@ -22,7 +22,7 @@ Les utilisateurs connectés peuvent quant à eux laisser une réaction sur une i
 
 * Backend : Node.js
 * Frontend : React
-* ... 
+* Base de donnée : MySQL
 
 ## Site du projet
 
