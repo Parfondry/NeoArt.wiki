@@ -1,23 +1,7 @@
 # Analyse de la sécurité
 
-## Biens à protéger
-
-
-
-
-
-
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
-
 ## Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace. 
 ### Serveur Web
 
 * Une attaque DDoS :
@@ -90,8 +74,6 @@ Classez ces menaces en fonction du risque.]
      * Restriction des privilèges d’administrateur de base de données, en particulier pour les comptes des applications.
 
      * Stockage sécurisé des données sensibles (par exemple avec hachage des mots de passe) afin de limiter l’impact en cas de fuite de données.
-
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
 ## Suivi de la sécurisation
 
